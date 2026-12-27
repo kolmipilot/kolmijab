@@ -117,6 +117,18 @@ class CfgVehicles {
         damageResistance = 0.02;
         crewVulnerable = 0;
 
+        // With ACE vehicle damage switched on, ACE decides what each hit does. There is no ammunition on board that could go off
+        ace_vehicle_damage_hullDetonationProb = 0;
+        ace_vehicle_damage_turretDetonationProb = 0;
+        ace_vehicle_damage_engineDetonationProb = 0;
+        ace_vehicle_damage_hullFireProb = 0.5;
+        ace_vehicle_damage_turretFireProb = 0;
+        ace_vehicle_damage_engineFireProb = 0.5;
+        ace_vehicle_damage_detonationDuringFireProb = 0.1;
+        // ACE leaves parts alone that it does not know. As a wheel, the launcher simply takes the damage of the hit
+        ace_vehicle_damage_hitpointAlias[] = {{"wheel", {"HitLauncher"}}};
+        ace_cookoff_cookoffSelections[] = {"hatch_commander", "hatch_driver"};
+
         // Driving
         simulation = "tankX";
         maxSpeed = 65;
@@ -380,18 +392,18 @@ class CfgVehicles {
             class HitHull: HitHull {
                 name = "hit_hull";
                 visual = "-";
-                armor = 1;
+                armor = 1.15; // Two hits of an RPG-7 or an NLAW, one is not enough even for a MAAWS
                 radius = 0.4;
                 passThrough = 1;
                 explosionShielding = 0.2;
-                minimalHit = 0.14;
+                minimalHit = 0.18; // Keeps 30 mm rounds from wearing it down
             };
             class HitEngine: HitEngine {
                 name = "hit_engine";
                 visual = "-";
-                armor = 0.8;
+                armor = 0.65; // One hit of an RPG-7 stops it
                 radius = 0.35;
-                passThrough = 0.2;
+                passThrough = 1;
                 explosionShielding = 0.2;
                 minimalHit = 0.24;
             };
@@ -416,6 +428,16 @@ class CfgVehicles {
                 passThrough = 0;
                 explosionShielding = 1.4;
                 minimalHit = 0.08;
+            };
+            class HitLauncher { // From 0.9 on the bridge addon does not start the launcher any more
+                name = "hit_launcher";
+                material = -1;
+                visual = "-";
+                armor = 0.35;
+                radius = 0.4;
+                passThrough = 0;
+                explosionShielding = 1;
+                minimalHit = 0.1;
             };
         };
 
@@ -449,6 +471,7 @@ class CfgVehicles {
                 memoryPointsGetInGunner = "pos commander";
                 memoryPointsGetInGunnerDir = "pos commander dir";
                 memoryPointGunnerOptics = "commanderview";
+                gunBeg = "hatch_commander"; // ACE lets smoke out here when the vehicle burns
                 gunnerOpticsModel = "\A3\weapons_f\reticle\Optics_Commander_02_F";
                 gunnerForceOptics = 0; // Sees his compartment first, the camera is the sight
                 forceHideGunner = 0;
@@ -525,6 +548,7 @@ class CfgVehicles {
         EGVAR(bridge,launch) = "bridge_launch"; // Animation sources
         EGVAR(bridge,gone) = "bridge_gone";
         EGVAR(bridge,pitch) = "bridge_pitch";
+        EGVAR(bridge,hitPoint) = "HitLauncher";
         EGVAR(bridge,near) = "bridge_near"; // Memory point under the near end of the laid bridge
         EGVAR(bridge,length) = 19.2; // From there to the far end
         EGVAR(bridge,maxPitch) = 12; // Degrees at 1 of the pitch source, see data\model.cfg

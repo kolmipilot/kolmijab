@@ -23,7 +23,10 @@ if (isNull _display) exitWith {};
 private _phase = _vehicle animationSourcePhase getText (configOf _vehicle >> QEGVAR(bridge,launch));
 
 (_display displayCtrl IDC_BRIDGE) ctrlSetText ([_vehicle] call EFUNC(bridge,getState));
-(_display displayCtrl IDC_LAUNCHER) ctrlSetText format ["%1%2", round (_phase * 100), "%"];
+private _launcher = _display displayCtrl IDC_LAUNCHER;
+private _isBroken = _vehicle getHitPointDamage "HitLauncher" >= 0.9;
+_launcher ctrlSetText ([format ["%1%2", round (_phase * 100), "%"], LLSTRING(Broken)] select _isBroken);
+_launcher ctrlSetTextColor ([[COLOR_OK], [COLOR_BAD]] select _isBroken);
 (_display displayCtrl IDC_SLOPE) ctrlSetText format ["%1°", round asin (vectorDir _vehicle select 2)];
 (_display displayCtrl IDC_ROLL) ctrlSetText format ["%1°", round abs asin (vectorSide _vehicle select 2)];
 (_display displayCtrl IDC_HEADING) ctrlSetText format ["%1°", [round getDir _vehicle % 360, 3] call CBA_fnc_formatNumber];

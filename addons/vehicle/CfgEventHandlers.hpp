@@ -15,3 +15,11 @@ class Extended_PostInit_EventHandlers {
         init = QUOTE(call COMPILE_SCRIPT(XEH_postInit));
     };
 };
+
+class Extended_Dammaged_EventHandlers {
+    class kolmijab_jab {
+        class ADDON {
+            dammaged = QUOTE(call FUNC(handleDammaged));
+        };
+    };
+};

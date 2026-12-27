@@ -41,6 +41,10 @@
             <English>Lays the bridge on the vehicle, picks up the bridge in front, or stops the launcher and brings it back. Driver and commander.</English>
             <Polish>Rozkłada most z pojazdu, zabiera most leżący z przodu albo przerywa pracę i składa wyrzutnię. Kierowca i dowódca.</Polish>
         </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_LauncherBroken">
+            <English>The launcher is broken and needs repair.</English>
+            <Polish>Wyrzutnia jest zniszczona i wymaga naprawy.</Polish>
+        </Key>
         <Key ID="STR_KOLMIJAB_Bridge_Lay">
             <English>Lay bridge</English>
             <Polish>Rozłóż most</Polish>

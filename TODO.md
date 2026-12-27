@@ -43,6 +43,10 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 
 - [x] Config with a driver and a commander. An AI drives it on a road and over the bridge on a local server (2026-12-27).
 - [x] Eden and Zeus entry with a preview picture.
+- [x] Damage by place, checked with real rockets on local servers: one hit at the rear stops the engine, two in the hull destroy the vehicle. Rifles and .50 cal do nothing.
+- [x] ACE vehicle damage: the engine stops the same way. Two hits in the hull nearly always knock the vehicle out, but ACE leaves a wreck that can be repaired.
+- [ ] With ACE vehicle damage, an AI crew may leave after any real hit, because ACE takes a vehicle without a gunner for one that cannot shoot.
+- [ ] The paint does not change when the vehicle is damaged or destroyed.
 - [ ] Drive it as a player: both seats, commander's place, camera and screens, driver's screen, getting in and out, sounds.
 
 ## 4. Bridge
@@ -58,7 +62,7 @@ Checked on local dedicated servers without players (2026-12-27).
 - [x] Stop halfway, by request and because the vehicle moved.
 - [ ] Find out why one of about 35 test runs on slopes put no bridge down. It did not happen again in 29 runs that logged the reason.
 - [ ] AI drives around the bridge instead of over it unless a script gives it a path.
-- [ ] Damage to the launcher does not stop it from working yet.
+- [x] A broken launcher does not start until it is repaired. One that breaks while it moves still finishes.
 - [ ] Test the menu entries, the key, the messages and the vehicle being held in place with a player.
 - [ ] Test with several players, a change of driver and a late joiner.
 

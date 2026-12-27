@@ -8,6 +8,7 @@
 
 #include "\z\kolmijab\addons\main\script_macros.hpp"
 
+#define MAX_HULL_DAMAGE 0.9 // From here on the vehicle is destroyed. ACE vehicle damage stops at 0.89
 #define SCREEN_INTERVAL 0.2 // Seconds between two updates of the screens
 
 #define IDC_SPEED 101

@@ -37,6 +37,8 @@ private _isAllowed = switch (_motion) do {
 };
 if (!_isAllowed) exitWith {};
 
+private _damage = _vehicle getHitPointDamage getText (configOf _vehicle >> QGVAR(hitPoint));
+if (!isNil "_damage" && {_damage >= MAX_DAMAGE}) exitWith {[LSTRING(LauncherBroken)] call _notify};
 if (!isEngineOn _vehicle) exitWith {[LSTRING(EngineOff)] call _notify};
 if (abs speed _vehicle > MAX_SPEED) exitWith {[LSTRING(Stop)] call _notify};
 

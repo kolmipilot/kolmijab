@@ -24,6 +24,7 @@
 
 #define MAX_SPEED 1 // km/h
 #define MAX_MOVE 1 // Metres the vehicle may move while the launcher works
+#define MAX_DAMAGE 0.9 // Of the launcher, from here on it does not start
 #define MAX_ROLL 8 // Degrees
 #define MAX_STEP 0.6 // Metres between the ground under the near end and the plane of the vehicle
 #define MAX_BUMP 0.35 // Metres the ground may stand out into the bridge
