@@ -1,4 +1,6 @@
 [default]
+binarize = true
+file_patching = false # With it the game loads the raw 28 MB model from the project folder, placing the vehicle takes 3.5 s
 workshop = [
     "450814997",  # CBA_A3
     "463939057",  # ace

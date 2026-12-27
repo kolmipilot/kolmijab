@@ -17,6 +17,7 @@
 
 params ["_vehicle"];
 
-getArray (configOf _vehicle >> QGVAR(points)) apply {
-    _vehicle modelToWorldWorld (_vehicle selectionPosition [_x, "Memory"])
-}
+private _config = configOf _vehicle;
+private _near = _vehicle selectionPosition [getText (_config >> QGVAR(near)), "Memory"];
+
+[_near, _near vectorAdd [0, getNumber (_config >> QGVAR(length)), 0]] apply {_vehicle modelToWorldWorld _x}
