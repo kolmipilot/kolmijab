@@ -101,6 +101,14 @@
             <English>Stop the vehicle first.</English>
             <Polish>Najpierw zatrzymaj pojazd.</Polish>
         </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_StowTime">
+            <English>Stowing time (s)</English>
+            <Polish>Czas składania (s)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_StowTime_Tooltip">
+            <English>Seconds the empty launcher needs to come back after the bridge is laid. The vehicle can drive off meanwhile.</English>
+            <Polish>Ile sekund pusty wysięgnik wraca na pojazd po położeniu mostu. Pojazd może w tym czasie odjechać.</Polish>
+        </Key>
         <Key ID="STR_KOLMIJAB_Bridge_Tilted">
             <English>The vehicle leans too far to the side.</English>
             <Polish>Pojazd jest zbyt przechylony na bok.</Polish>

@@ -26,13 +26,15 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [x] Take hull, running gear, tracks and driver's place from the ABV.
 - [x] Model the scissor bridge and the launcher from scratch, with woodland and sand paint.
 - [x] Detail levels, collision, driving and hit geometry, named points and animations.
+- [x] Commander's place in the hull under the cupola, with windows, consoles, camera picture and a live bridge screen. Seen in renders only.
+- [x] Remove the muzzle flash of the ABV's machine gun that hung over the cylinders.
 - [ ] Look at the model in the game: textures, distant detail levels, shadows, interior, and the blade and the bridge while they move (kolmipilot). Only renders and a server without a picture have been used so far.
 
 ## 3. Vehicle
 
 - [x] Config with a driver and a commander. An AI drives it on a road and over the bridge on a local server (2026-12-27).
 - [x] Eden and Zeus entry with a preview picture.
-- [ ] Drive it as a player: both seats, commander's camera, driver's screen, getting in and out, sounds.
+- [ ] Drive it as a player: both seats, commander's place, camera and screens, driver's screen, getting in and out, sounds.
 
 ## 4. Bridge
 
@@ -42,6 +44,8 @@ Checked on local dedicated servers without players (2026-12-27).
 - [x] Refuse with the engine off, with people in the way, on ground that is too uneven, and over deep water.
 - [x] Drive over the laid bridge with a tank, an MRAP, a truck and the JAB, driven by AI on a scripted path. A soldier and a tank stand on it, the tank also with nothing underneath.
 - [x] Pick the bridge up from the other end. Paint and damage are kept.
+- [x] Fold the empty launcher in 12 seconds and let the vehicle drive off meanwhile, backwards or forwards over the bridge.
+- [ ] The blade passes through the bridge if the vehicle drives forward in the first seconds of folding.
 - [x] Stop halfway, by request and because the vehicle moved.
 - [ ] Find out why one of about 35 test runs on slopes put no bridge down. It did not happen again in 29 runs that logged the reason.
 - [ ] AI drives around the bridge instead of over it unless a script gives it a path.

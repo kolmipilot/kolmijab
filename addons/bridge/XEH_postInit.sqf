@@ -12,7 +12,9 @@ if (isServer) then {
 // A new driver on another machine takes over the vehicle while the launcher works
 ["Tank", "Local", {
     params ["_vehicle", "_isLocal"];
-    if (_isLocal && {_vehicle getVariable [QGVAR(motion), ""] isNotEqualTo ""}) then {
+    private _motion = _vehicle getVariable [QGVAR(motion), ""];
+    private _isFree = _motion isEqualTo MOTION_STOW && {!(_vehicle getVariable [QGVAR(loaded), true])};
+    if (_isLocal && {_motion isNotEqualTo ""} && {!_isFree}) then {
         [_vehicle, true] call FUNC(holdVehicle);
     };
 }] call CBA_fnc_addClassEventHandler;

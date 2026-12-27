@@ -27,9 +27,10 @@ class CfgVehicles {
         editorSubcategory = "EdSubcat_Tanks";
         model = QPATHTOF(data\kolmijab_jab.p3d);
         editorPreview = QPATHTOF(data\preview_jab.jpg);
-        hiddenSelections[] = {"screen_dash", "camo_hull_1", "camo_hull_2", "camo_hull_3", "camo_hull_4", "camo_gear", "camo_launcher", "camo_bridge"};
+        hiddenSelections[] = {"screen_dash", "screen_status", "camo_hull_1", "camo_hull_2", "camo_hull_3", "camo_hull_4", "camo_gear", "camo_launcher", "camo_bridge"};
         hiddenSelectionsTextures[] = {
             "#(rgb,1024,1024,1)ui('kolmijab_vehicle_driverScreen','kolmijab_vehicle_driverScreen','ca')",
+            "#(rgb,1024,1024,1)ui('kolmijab_vehicle_commanderScreen','kolmijab_vehicle_commanderScreen','ca')",
             QPATHTOF(data\jab_hull_1_co.paa), QPATHTOF(data\jab_hull_2_co.paa),
             QPATHTOF(data\jab_hull_3_co.paa), QPATHTOF(data\jab_hull_4_co.paa),
             QPATHTOF(data\jab_gear_co.paa), QPATHTOF(data\jab_launcher_co.paa),
@@ -41,13 +42,14 @@ class CfgVehicles {
                 author = AUTHOR;
                 textures[] = {
                     "#(rgb,1024,1024,1)ui('kolmijab_vehicle_driverScreen','kolmijab_vehicle_driverScreen','ca')",
+                    "#(rgb,1024,1024,1)ui('kolmijab_vehicle_commanderScreen','kolmijab_vehicle_commanderScreen','ca')",
                     QPATHTOF(data\jab_hull_1_co.paa), QPATHTOF(data\jab_hull_2_co.paa),
                     QPATHTOF(data\jab_hull_3_co.paa), QPATHTOF(data\jab_hull_4_co.paa),
                     QPATHTOF(data\jab_gear_co.paa), QPATHTOF(data\jab_launcher_co.paa),
                     QPATHTOEF(bridge,data\jab_bridge_co.paa)
                 };
                 materials[] = {
-                    "", // The screen keeps its own
+                    "", "", // The screens keep their own
                     QPATHTOF(data\jab_hull_1.rvmat), QPATHTOF(data\jab_hull_2.rvmat),
                     QPATHTOF(data\jab_hull_3.rvmat), QPATHTOF(data\jab_hull_4.rvmat),
                     QPATHTOF(data\jab_gear.rvmat), QPATHTOF(data\jab_launcher.rvmat),
@@ -59,13 +61,14 @@ class CfgVehicles {
                 displayName = CSTRING(Sand);
                 textures[] = {
                     "#(rgb,1024,1024,1)ui('kolmijab_vehicle_driverScreen','kolmijab_vehicle_driverScreen','ca')",
+                    "#(rgb,1024,1024,1)ui('kolmijab_vehicle_commanderScreen','kolmijab_vehicle_commanderScreen','ca')",
                     QPATHTOF(data\jab_hull_1_sand_co.paa), QPATHTOF(data\jab_hull_2_sand_co.paa),
                     QPATHTOF(data\jab_hull_3_sand_co.paa), QPATHTOF(data\jab_hull_4_sand_co.paa),
                     QPATHTOF(data\jab_gear_sand_co.paa), QPATHTOF(data\jab_launcher_sand_co.paa),
                     QPATHTOEF(bridge,data\jab_bridge_sand_co.paa)
                 };
                 materials[] = {
-                    "", // The screen keeps its own
+                    "", "", // The screens keep their own
                     QPATHTOF(data\jab_hull_1_sand.rvmat), QPATHTOF(data\jab_hull_2_sand.rvmat),
                     QPATHTOF(data\jab_hull_3_sand.rvmat), QPATHTOF(data\jab_hull_4_sand.rvmat),
                     QPATHTOF(data\jab_gear_sand.rvmat), QPATHTOF(data\jab_launcher_sand.rvmat),
@@ -447,8 +450,8 @@ class CfgVehicles {
                 memoryPointsGetInGunnerDir = "pos commander dir";
                 memoryPointGunnerOptics = "commanderview";
                 gunnerOpticsModel = "\A3\weapons_f\reticle\Optics_Commander_02_F";
-                gunnerForceOptics = 1;
-                forceHideGunner = 1;
+                gunnerForceOptics = 0; // Sees his compartment first, the camera is the sight
+                forceHideGunner = 1; // The folded bridge lies over the hatch
                 canHideGunner = 0;
                 viewGunnerInExternal = 0;
                 gunnerAction = "Commander_MBT_01_cannon_F_in";
@@ -456,10 +459,21 @@ class CfgVehicles {
                 gunnerGetInAction = "GetInLow";
                 gunnerGetOutAction = "GetOutLow";
                 gunnerCompartments = "Compartment1";
-                LODTurnedIn = 1100;
+                LODTurnedIn = 1000;
                 LODOpticsIn = 0;
                 turretInfoType = "RscOptics_MBT_01_commander";
                 class HitPoints {};
+                class ViewGunner { // The windows of the cupola and the screens below them in one view
+                    initAngleX = -14;
+                    minAngleX = -65;
+                    maxAngleX = 85;
+                    initAngleY = 0;
+                    minAngleY = -150;
+                    maxAngleY = 150;
+                    initFov = 0.95;
+                    minFov = 0.25;
+                    maxFov = 1.25;
+                };
                 class ViewOptics {
                     initAngleX = 0;
                     minAngleX = -30;
@@ -475,7 +489,7 @@ class CfgVehicles {
             };
         };
 
-        // Screen inside with the view ahead
+        // Screens inside: the driver sees the view ahead, the commander the picture of the camera
         class RenderTargets {
             class driver_display {
                 renderTarget = "kolmijab_driver_pip"; // Same name as in the model texture
@@ -487,6 +501,18 @@ class CfgVehicles {
                     renderQuality = 2;
                     fov = 0.8;
                     turret[] = {-1};
+                };
+            };
+            class commander_display {
+                renderTarget = "kolmijab_commander_pip";
+                BBoxes[] = {"pip_com_tl", "pip_com_tr", "pip_com_bl", "pip_com_br"};
+                class CameraView1 {
+                    pointPosition = "commanderview";
+                    pointDirection = "commanderview_dir";
+                    renderVisionMode = 0;
+                    renderQuality = 2;
+                    fov = 0.7;
+                    turret[] = {0};
                 };
             };
         };
@@ -528,13 +554,14 @@ class CfgVehicles {
         editorPreview = QPATHTOF(data\preview_jab_sand.jpg);
         hiddenSelectionsTextures[] = {
             "#(rgb,1024,1024,1)ui('kolmijab_vehicle_driverScreen','kolmijab_vehicle_driverScreen','ca')",
+            "#(rgb,1024,1024,1)ui('kolmijab_vehicle_commanderScreen','kolmijab_vehicle_commanderScreen','ca')",
             QPATHTOF(data\jab_hull_1_sand_co.paa), QPATHTOF(data\jab_hull_2_sand_co.paa),
             QPATHTOF(data\jab_hull_3_sand_co.paa), QPATHTOF(data\jab_hull_4_sand_co.paa),
             QPATHTOF(data\jab_gear_sand_co.paa), QPATHTOF(data\jab_launcher_sand_co.paa),
             QPATHTOEF(bridge,data\jab_bridge_sand_co.paa)
         };
         hiddenSelectionsMaterials[] = {
-            "", // The screen keeps its own
+            "", "", // The screens keep their own
             QPATHTOF(data\jab_hull_1_sand.rvmat), QPATHTOF(data\jab_hull_2_sand.rvmat),
             QPATHTOF(data\jab_hull_3_sand.rvmat), QPATHTOF(data\jab_hull_4_sand.rvmat),
             QPATHTOF(data\jab_gear_sand.rvmat), QPATHTOF(data\jab_launcher_sand.rvmat),

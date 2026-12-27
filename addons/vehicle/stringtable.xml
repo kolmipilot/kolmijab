@@ -13,6 +13,10 @@
             <English>Commander</English>
             <Polish>Dowódca</Polish>
         </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Course">
+            <English>Heading</English>
+            <Polish>Kurs</Polish>
+        </Key>
         <Key ID="STR_KOLMIJAB_Vehicle_Damaged">
             <English>DAMAGED</English>
             <Polish>USZKODZENIE</Polish>
@@ -41,9 +45,17 @@
             <English>M1110 JAB (Sand)</English>
             <Polish>M1110 JAB (piaskowy)</Polish>
         </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Launcher">
+            <English>Launcher</English>
+            <Polish>Wysięgnik</Polish>
+        </Key>
         <Key ID="STR_KOLMIJAB_Vehicle_Ok">
             <English>OK</English>
             <Polish>OK</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Roll">
+            <English>Tilt</English>
+            <Polish>Przechył</Polish>
         </Key>
         <Key ID="STR_KOLMIJAB_Vehicle_Rpm">
             <English>rpm</English>
@@ -52,6 +64,14 @@
         <Key ID="STR_KOLMIJAB_Vehicle_Sand">
             <English>Sand</English>
             <Polish>Piaskowy</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Slope">
+            <English>Slope</English>
+            <Polish>Pochylenie</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Speed">
+            <English>Speed</English>
+            <Polish>Prędkość</Polish>
         </Key>
         <Key ID="STR_KOLMIJAB_Vehicle_TrackLeft">
             <English>Left track</English>

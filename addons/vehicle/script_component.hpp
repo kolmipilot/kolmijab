@@ -8,7 +8,7 @@
 
 #include "\z\kolmijab\addons\main\script_macros.hpp"
 
-#define SCREEN_INTERVAL 0.2 // Seconds between two updates of the screen
+#define SCREEN_INTERVAL 0.2 // Seconds between two updates of the screens
 
 #define IDC_SPEED 101
 #define IDC_RPM 102
@@ -19,6 +19,9 @@
 #define IDC_TRACK_L 107
 #define IDC_TRACK_R 108
 #define IDC_BRIDGE 109
+#define IDC_LAUNCHER 110
+#define IDC_SLOPE 111
+#define IDC_ROLL 112
 
 #define BAR_WIDTH 0.9 // Of the full fuel bar, share of the screen width
 

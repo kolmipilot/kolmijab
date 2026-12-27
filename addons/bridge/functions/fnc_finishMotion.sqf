@@ -51,4 +51,6 @@ if (_motion isNotEqualTo MOTION_STOW) exitWith {
 };
 
 _vehicle setVariable [QGVAR(motion), "", true];
-[QGVAR(holdVehicle), [_vehicle, false], _vehicle] call CBA_fnc_targetEvent;
+if (_vehicle getVariable [QGVAR(loaded), true]) then { // Without the bridge it was let go at the start
+    [QGVAR(holdVehicle), [_vehicle, false], _vehicle] call CBA_fnc_targetEvent;
+};

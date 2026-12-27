@@ -26,10 +26,14 @@ private _config = configOf _vehicle;
 private _launch = getText (_config >> QGVAR(launch));
 private _pitchSource = getText (_config >> QGVAR(pitch));
 private _target = parseNumber (_motion isNotEqualTo MOTION_STOW);
-private _speed = ANIMATION_PERIOD / GVAR(layTime);
+
+// Without the bridge the launcher comes back fast, and the vehicle can drive off meanwhile
+private _isFree = _motion isEqualTo MOTION_STOW && {!(_vehicle getVariable [QGVAR(loaded), true])};
+private _time = [GVAR(layTime), GVAR(stowTime)] select _isFree;
+private _speed = ANIMATION_PERIOD / _time;
 
 _vehicle setVariable [QGVAR(motion), _motion, true];
-[QGVAR(holdVehicle), [_vehicle, true], _vehicle] call CBA_fnc_targetEvent;
+[QGVAR(holdVehicle), [_vehicle, !_isFree], _vehicle] call CBA_fnc_targetEvent;
 _vehicle animateSource [_launch, _target, _speed];
 if (_target isEqualTo 0) then {
     _vehicle animateSource [_pitchSource, 0, _speed];
@@ -69,6 +73,6 @@ _vehicle setVariable [QGVAR(motionId), _id];
     [_vehicle, _motion, _bridge] call FUNC(finishMotion);
 }, CHECK_INTERVAL, [
     _vehicle, _motion, _pitch, _bridge, _id, getPosWorld _vehicle,
-    CBA_missionTime + GVAR(layTime) * 1.2 + 2, false,
+    CBA_missionTime + _time * 1.2 + 2, false,
     _launch, _pitchSource, _target, _speed
 ]] call CBA_fnc_addPerFrameHandler;

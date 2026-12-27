@@ -1,4 +1,4 @@
-// Contents of the screen inside the vehicle. The model shows it through a ui texture, see hiddenSelectionsTextures.
+// Contents of the screens inside the vehicle. The model shows them through ui textures, see hiddenSelectionsTextures.
 // Coordinates and sizes are shares of the texture
 class RscText;
 
@@ -98,5 +98,21 @@ class GVAR(driverScreen) {
         SCREEN_ROW(TrackLeft,IDC_TRACK_L,0.56);
         SCREEN_ROW(TrackRight,IDC_TRACK_R,0.66);
         SCREEN_ROW(Bridge,IDC_BRIDGE,0.76);
+    };
+};
+
+class GVAR(commanderScreen) {
+    idd = -1;
+    onLoad = QUOTE(uiNamespace setVariable [ARR_2(QQGVAR(commanderScreen),_this select 0)]);
+    class ControlsBackground {
+        class Background: GVAR(ScreenBackground) {};
+    };
+    class Controls {
+        SCREEN_ROW(Bridge,IDC_BRIDGE,0.06);
+        SCREEN_ROW(Launcher,IDC_LAUNCHER,0.2);
+        SCREEN_ROW(Slope,IDC_SLOPE,0.34);
+        SCREEN_ROW(Roll,IDC_ROLL,0.48);
+        SCREEN_ROW(Course,IDC_HEADING,0.62);
+        SCREEN_ROW(Speed,IDC_SPEED,0.76);
     };
 };
