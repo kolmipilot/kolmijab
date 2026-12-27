@@ -61,13 +61,13 @@ _vehicle setVariable [QGVAR(motionId), _id];
 
     // The slope of the banks is added while the bridge opens, clear of the vehicle
     private _phase = _vehicle animationSourcePhase _launch;
-    if (!_isPitched && {_target isEqualTo 1} && {_phase > PITCH_PHASE}) then {
+    if (!_isPitched && _target isEqualTo 1 && _phase > PITCH_PHASE) then {
         _args set [7, true];
         _vehicle animateSource [_pitchSource, _pitch, _speed];
     };
 
     // The time limit helps if a server does not move the animation itself
-    if (abs (_phase - _target) > 0.001 && {CBA_missionTime < _endTime}) exitWith {};
+    if (abs (_phase - _target) > 0.001 && CBA_missionTime < _endTime) exitWith {};
 
     [_handle] call CBA_fnc_removePerFrameHandler;
     [_vehicle, _motion, _bridge] call FUNC(finishMotion);

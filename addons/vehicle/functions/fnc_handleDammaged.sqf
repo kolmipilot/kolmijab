@@ -23,7 +23,7 @@
 
 params ["_vehicle", "", "_damage", "", "_hitPoint", "_shooter"];
 
-if (!local _vehicle || {!alive _vehicle} || {_damage < MAX_HULL_DAMAGE} || {_hitPoint != "HitHull"}) exitWith {};
+if (!local _vehicle || {!alive _vehicle} || _damage < MAX_HULL_DAMAGE || _hitPoint != "HitHull") exitWith {};
 TRACE_3("hull broken",_vehicle,_damage,_shooter);
 
 // Only the server can name the one who did it
