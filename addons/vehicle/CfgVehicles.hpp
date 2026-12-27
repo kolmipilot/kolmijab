@@ -134,7 +134,7 @@ class CfgVehicles {
         dampingRateFullThrottle = 0.3;
         dampingRateZeroThrottleClutchEngaged = 5;
         dampingRateZeroThrottleClutchDisengaged = 0.5;
-        tankTurnForce = 718300; // 11 * mass
+        tankTurnForce = 900000; // 55 degrees per second on the spot. With more, the AI strays from the middle of the bridge
         latency = 0.1;
         engineLosses = 25;
         transmissionLosses = 15;

@@ -28,6 +28,9 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [x] Detail levels, collision, driving and hit geometry, named points and animations.
 - [x] Commander's place in the hull under the cupola, with windows, consoles, camera picture and a live bridge screen. Seen in the game by kolmipilot.
 - [x] Hatch that opens over the commander. He can turn out under the folded bridge too. The lid swings to the back, under the bridge.
+- [x] Stripes in the shadow from the hatch: the shadow mesh of its ring is one closed solid now.
+- [ ] Look at the shadow around the hatch in the game.
+- [x] Turns about 20 % faster on the spot. With still more force the AI strays from the middle of the bridge.
 - [ ] Look at the turned out commander in the game: hands, height, lid.
 - [x] Remove the muzzle flash of the ABV's machine gun that hung over the cylinders.
 - [ ] Look at the model in the game: textures, distant detail levels, shadows, interior, and the blade and the bridge while they move (kolmipilot). Only renders and a server without a picture have been used so far.
