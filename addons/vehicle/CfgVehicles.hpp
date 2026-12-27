@@ -452,7 +452,7 @@ class CfgVehicles {
                 gunnerOpticsModel = "\A3\weapons_f\reticle\Optics_Commander_02_F";
                 gunnerForceOptics = 0; // Sees his compartment first, the camera is the sight
                 forceHideGunner = 1; // The folded bridge lies over the hatch
-                canHideGunner = 0;
+                canHideGunner = -1; // With 0 the game treats him as turned out and shows the outside of the hull
                 viewGunnerInExternal = 0;
                 gunnerAction = "Commander_MBT_01_cannon_F_in";
                 gunnerInAction = "Commander_MBT_01_cannon_F_in";
