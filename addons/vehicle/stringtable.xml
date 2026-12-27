@@ -1,8 +1,69 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="KOLMIJAB">
     <Package name="Vehicle">
+        <Key ID="STR_KOLMIJAB_Vehicle_Bridge">
+            <English>Bridge</English>
+            <Polish>Most</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Broken">
+            <English>BROKEN</English>
+            <Polish>AWARIA</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Commander">
+            <English>Commander</English>
+            <Polish>Dowódca</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Damaged">
+            <English>DAMAGED</English>
+            <Polish>USZKODZENIE</Polish>
+        </Key>
         <Key ID="STR_KOLMIJAB_Vehicle_DisplayName">
             <English>Vehicle</English>
+            <Polish>Pojazd</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Engine">
+            <English>Engine</English>
+            <Polish>Silnik</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Fuel">
+            <English>Fuel</English>
+            <Polish>Paliwo</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Heading">
+            <English>hdg</English>
+            <Polish>kurs</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_JAB">
+            <English>M1110 JAB</English>
+            <Polish>M1110 JAB</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_JAB_Sand">
+            <English>M1110 JAB (Sand)</English>
+            <Polish>M1110 JAB (piaskowy)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Ok">
+            <English>OK</English>
+            <Polish>OK</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Rpm">
+            <English>rpm</English>
+            <Polish>obr.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Sand">
+            <English>Sand</English>
+            <Polish>Piaskowy</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_TrackLeft">
+            <English>Left track</English>
+            <Polish>Gąsienica lewa</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_TrackRight">
+            <English>Right track</English>
+            <Polish>Gąsienica prawa</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Vehicle_Woodland">
+            <English>Woodland</English>
+            <Polish>Leśny</Polish>
         </Key>
     </Package>
 </Project>

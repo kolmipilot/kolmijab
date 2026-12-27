@@ -7,6 +7,8 @@
 *.jpg binary
 *.ogg binary
 *.wss binary
+*.p3d binary
+*.rtm binary
 
 # Change GitHub language categorization
 addons/**/*.cpp linguist-language=SQF

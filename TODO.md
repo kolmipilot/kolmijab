@@ -21,29 +21,35 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 ## 2. Model
 
 - [x] Supply pictures of the JAB (kolmipilot, 2026-12-27). They are in `models/`, which Git ignores.
-- [ ] Settle the dimensions of the vehicle and the bridge.
-- [ ] Find out whether rran81's permission covers this mod.
-- [ ] Choose the parts to take from the ABV: hull, running gear, tracks, driver's place.
-  - Start from `addons/vehicle/data/kolmiabv_abv.p3d` in the ABV repository, commit `8652ea3` on `main`.
-  - The scripts that build it (`build_p3d.py`, `interior.py`, `m2.py`, `pose.py`) are in the project files under `stage4/r4/`. Do not start from `r23f.p3d` there: its `damper_*` selections are faulty.
-- [ ] Model the scissor bridge and the launcher from scratch.
-- [ ] Detail levels, collision, driving and hit geometry, named points and animations.
+- [x] Dimensions of the vehicle and the bridge. The laid bridge is 19.2 m long.
+- [ ] Find out whether rran81's permission covers this mod. Hull parts of that model are now in `addons/vehicle/data`, so settle it before anything is published.
+- [x] Take hull, running gear, tracks and driver's place from the ABV.
+- [x] Model the scissor bridge and the launcher from scratch, with woodland and sand paint.
+- [x] Detail levels, collision, driving and hit geometry, named points and animations.
+- [ ] Look at the model in the game: textures, distant detail levels, shadows, interior, and the blade and the bridge while they move (kolmipilot). Only renders and a server without a picture have been used so far.
 
 ## 3. Vehicle
 
-- [ ] Config with a driver and a commander, drivable in game.
-- [ ] Eden and Zeus entry with a preview picture.
+- [x] Config with a driver and a commander. An AI drives it on a road and over the bridge on a local server (2026-12-27).
+- [x] Eden and Zeus entry with a preview picture.
+- [ ] Drive it as a player: both seats, commander's camera, driver's screen, getting in and out, sounds.
 
 ## 4. Bridge
 
-- [ ] Verify the points in section 5 of the specification with a simple test bridge.
-- [ ] Lay the bridge from the vehicle, with animation.
-- [ ] Drive over the laid bridge with a tank, a wheeled vehicle, on foot and with AI.
-- [ ] Pick the bridge up from either end.
-- [ ] Damage to the bridge and the launcher.
-- [ ] Test on a dedicated server, with a change of driver and a late joiner.
+Checked on local dedicated servers without players (2026-12-27).
+
+- [x] Lay the bridge on flat ground and on slopes up to 12 degrees. The default pace takes 60 seconds.
+- [x] Refuse with the engine off, with people in the way, on ground that is too uneven, and over deep water.
+- [x] Drive over the laid bridge with a tank, an MRAP, a truck and the JAB, driven by AI on a scripted path. A soldier and a tank stand on it, the tank also with nothing underneath.
+- [x] Pick the bridge up from the other end. Paint and damage are kept.
+- [x] Stop halfway, by request and because the vehicle moved.
+- [ ] Find out why one of about 35 test runs on slopes put no bridge down. It did not happen again in 29 runs that logged the reason.
+- [ ] AI drives around the bridge instead of over it unless a script gives it a path.
+- [ ] Damage to the launcher does not stop it from working yet.
+- [ ] Test the menu entries, the key, the messages and the vehicle being held in place with a player.
+- [ ] Test with several players, a change of driver and a late joiner.
 
 ## 5. Release
 
-- [ ] English and Polish texts.
+- [x] English and Polish texts.
 - [ ] Release with `python tools/release.py`, then replace the Workshop ID placeholder in `docs/README.md`.

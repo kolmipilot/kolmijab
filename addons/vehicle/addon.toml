@@ -1,0 +1,3 @@
+[binarize]
+# The game reads the poses as they are. Binarize would need the skeleton of the soldiers for them
+exclude = ["data/anim/*.rtm"]

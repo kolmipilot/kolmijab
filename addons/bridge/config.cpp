@@ -8,12 +8,15 @@ class CfgPatches {
         name = COMPONENT_NAME;
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
-            "kolmijab_common"
+            "kolmijab_common",
+            "ace_interact_menu",
+            "A3_Structures_F"
         };
-        units[] = {};
+        units[] = {"kolmijab_bridge", "kolmijab_bridge_sand"};
         weapons[] = {};
         VERSION_CONFIG;
     };
 };
 
 #include "CfgEventHandlers.hpp"
+#include "CfgVehicles.hpp"

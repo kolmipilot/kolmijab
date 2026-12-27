@@ -28,23 +28,27 @@
 **kolmipilot's Joint Assault Bridge** (KOLMIJAB) is an Arma 3 mod in early development. Its goal is to add the M1110 Joint Assault Bridge, an armoured bridge layer on an Abrams chassis with a bridge that other vehicles can really cross.
 
 > [!IMPORTANT]
-> The mod is only a project template so far. It adds nothing to the game yet.
+> The vehicle and the bridge work on a test server, but have not been tried by players yet.
 
 ## Current State
 
-* **Framework:** Main and common addons, and empty vehicle and bridge addons, with CBA versioning and function registration.
-* **Vehicle and bridge:** Not started.
+* **Bridge layer:** M1110 JAB in woodland and sand, with a driver and a commander, without weapons.
+* **Scissor bridge:** The crew lays a 19.2 m bridge, vehicles drive across, and the crew picks it up again from either end.
 * **Public release:** None.
 
-## Planned Features
+## Using the Bridge
 
-* **Bridge layer:** A drivable tracked vehicle with a crew of two.
-* **Scissor bridge:** The crew lays the bridge over a gap, vehicles drive across, and the crew picks it up again from either end.
+1. Stop in front of the gap with the engine running.
+2. As the driver or the commander, open the ACE self interaction menu and choose **Lay bridge**, or set a key under *Configure Addons*. The vehicle has to stand still until the launcher is back.
+3. To pick a bridge up, drive up to one of its ends and choose **Pick up bridge**. If the vehicle is not lined up, a message says how far to move and turn.
+
+The banks may differ by up to 12 degrees of slope. The laying time is a CBA setting, 60 seconds by default.
 
 ## Requirements
 
 * **Arma 3:** 2.20 or later
 * **CBA A3:** 3.19.0 or later
+* **ACE3**
 
 ## Documentation
 
@@ -71,7 +75,7 @@ For new contributors, see the [Contributing Setup & Guidelines](./.github/CONTRI
 
 ## Credits
 
-Based on A3_Mod_Template by WOJTEK885. Includes header files from [CBA_A3](https://github.com/CBATeam/CBA_A3) and development tools derived from [ACE3](https://github.com/acemod/ACE3).
+The hull is derived from a model by [rran81](https://sketchfab.com/rran81). Based on A3_Mod_Template by WOJTEK885. Includes header files from [CBA_A3](https://github.com/CBATeam/CBA_A3) and development tools derived from [ACE3](https://github.com/acemod/ACE3).
 
 ## License
 

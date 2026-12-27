@@ -1,8 +1,121 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="KOLMIJAB">
     <Package name="Bridge">
+        <Key ID="STR_KOLMIJAB_Bridge_Backward">
+            <English>back</English>
+            <Polish>do tyłu</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Blocked">
+            <English>The ground between the banks is too high.</English>
+            <Polish>Teren między brzegami jest zbyt wysoki.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Cancel">
+            <English>Stop and stow launcher</English>
+            <Polish>Przerwij i złóż wyrzutnię</Polish>
+        </Key>
         <Key ID="STR_KOLMIJAB_Bridge_DisplayName">
             <English>Bridge</English>
+            <Polish>Most</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_EngineOff">
+            <English>The launcher needs a running engine.</English>
+            <Polish>Wyrzutnia wymaga włączonego silnika.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Forward">
+            <English>forward</English>
+            <Polish>do przodu</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_JABBridge">
+            <English>JAB bridge</English>
+            <Polish>Most JAB</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_JABBridge_Sand">
+            <English>JAB bridge (Sand)</English>
+            <Polish>Most JAB (piaskowy)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Key">
+            <English>Lay, pick up or stop</English>
+            <Polish>Rozłóż, zabierz lub przerwij</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Key_Tooltip">
+            <English>Lays the bridge on the vehicle, picks up the bridge in front, or stops the launcher and brings it back. Driver and commander.</English>
+            <Polish>Rozkłada most z pojazdu, zabiera most leżący z przodu albo przerywa pracę i składa wyrzutnię. Kierowca i dowódca.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Lay">
+            <English>Lay bridge</English>
+            <Polish>Rozłóż most</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_LayTime">
+            <English>Laying time (s)</English>
+            <Polish>Czas rozkładania (s)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_LayTime_Tooltip">
+            <English>Seconds the launcher needs to go all the way in one direction. The real one takes three to five minutes.</English>
+            <Polish>Ile sekund wyrzutnia potrzebuje na pełny ruch w jedną stronę. Prawdziwej zajmuje to od trzech do pięciu minut.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Left">
+            <English>left</English>
+            <Polish>lewo</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Moved">
+            <English>The vehicle moved. The launcher comes back.</English>
+            <Polish>Pojazd się poruszył. Wyrzutnia wraca.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_NotAligned">
+            <English>Line up with the bridge: %1 m %2, %3 m to the %4, turn %5° to the %6.</English>
+            <Polish>Ustaw się do mostu: %1 m %2, %3 m w %4, obrót %5° w %6.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Occupied">
+            <English>Someone or something is in the way of the bridge.</English>
+            <Polish>Ktoś lub coś stoi w miejscu mostu.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_PickUp">
+            <English>Pick up bridge</English>
+            <Polish>Zabierz most</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Right">
+            <English>right</English>
+            <Polish>prawo</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_StateEmpty">
+            <English>NONE</English>
+            <Polish>BRAK</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_StateLaying">
+            <English>LAYING</English>
+            <Polish>ROZKŁADANIE</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_StateLoaded">
+            <English>LOADED</English>
+            <Polish>NA POJEŹDZIE</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_StatePickingUp">
+            <English>PICKING UP</English>
+            <Polish>ZABIERANIE</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_StateStowing">
+            <English>STOWING</English>
+            <Polish>SKŁADANIE</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Stop">
+            <English>Stop the vehicle first.</English>
+            <Polish>Najpierw zatrzymaj pojazd.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Tilted">
+            <English>The vehicle leans too far to the side.</English>
+            <Polish>Pojazd jest zbyt przechylony na bok.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_TooSteep">
+            <English>The far end finds no support, or the slope is too steep.</English>
+            <Polish>Drugi koniec nie ma oparcia albo nachylenie jest zbyt duże.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Uneven">
+            <English>The ground in front of the vehicle is too uneven.</English>
+            <Polish>Teren przed pojazdem jest zbyt nierówny.</Polish>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_Water">
+            <English>One end of the bridge would lie in deep water.</English>
+            <Polish>Jeden koniec mostu leżałby w głębokiej wodzie.</Polish>
         </Key>
     </Package>
 </Project>

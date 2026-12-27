@@ -69,3 +69,23 @@ project:
 
 https://github.com/CBATeam/CBA_A3/blob/master/LICENSE.md
 
+## M1150 ABV Breacher model
+
+The hull is derived from "M1150 ABV Breacher – US Army (WARNO mod)" by
+[rran81](https://sketchfab.com/rran81), by way of kolmipilot's Assault Breacher Vehicle:
+
+- the hull in `addons/vehicle/data/kolmijab_jab.p3d`
+- `addons/vehicle/data/jab_hull_1` to `jab_hull_4`, files `_co.paa`, `_sand_co.paa`, `_nohq.paa` and `_smdi.paa`
+
+The original model is available at:
+
+https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8
+
+It is listed on Sketchfab under the Free Standard license. The author gave
+permission for kolmipilot's Assault Breacher Vehicle, on condition of credit.
+Whether that permission also covers this mod has not been confirmed. The hull is
+not covered by the license in `LICENSE.md`. It was converted to P3D, simplified
+and rotated, and the parts for mine clearing were removed.
+
+The bridge, the launcher, the wheels, the tracks, the driver's place and their
+textures are kolmipilot's own work.
