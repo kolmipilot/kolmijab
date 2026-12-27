@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="KOLMIJAB">
+    <Package name="Bridge">
+        <Key ID="STR_KOLMIJAB_Bridge_DisplayName">
+            <English>Bridge</English>
+        </Key>
+    </Package>
+</Project>

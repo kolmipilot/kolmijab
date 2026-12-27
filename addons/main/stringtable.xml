@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="KOLMIJAB">
+    <Package name="Main">
+        <Key ID="STR_KOLMIJAB_Main_DisplayName">
+            <English>Main</English>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Main_ModName">
+            <English>kolmipilot's Joint Assault Bridge</English>
+        </Key>
+        <Key ID="STR_KOLMIJAB_Main_Url">
+            <English>https://github.com/kolmipilot/kolmijab</English>
+        </Key>
+    </Package>
+</Project>

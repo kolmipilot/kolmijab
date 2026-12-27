@@ -1,0 +1,24 @@
+name = "kolmipilot's Joint Assault Bridge"
+author = "kolmipilot"
+prefix = "kolmijab"
+mainprefix = "z"
+
+[version]
+path = "addons/main/script_version.hpp"
+git_hash = 0
+
+[files]
+include = [
+    "mod.cpp",
+    "meta.cpp",
+    "LICENSE.md",
+    "README.md",
+]
+exclude = []
+
+[hemtt.release]
+folder = "kolmipilot's Joint Assault Bridge"
+
+[properties]
+author = "kolmipilot"
+url = "https://github.com/kolmipilot/kolmijab"

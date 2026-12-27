@@ -1,0 +1,11 @@
+// Stand-in for the game's own file, so HEMTT can resolve it without Arma 3 installed.
+// Only used by the checks and the binarizer, never packed. Keep surfaceInfo as it is in the game.
+surfaceInfo = "A3\data_f\Penetration\armour.bisurf";
+ambient[] = {0.317647, 0.345098, 0.54902, 1};
+diffuse[] = {0.317647, 0.345098, 0.54902, 1};
+forcedDiffuse[] = {0, 0, 0, 0};
+emmisive[] = {0, 0, 0, 1};
+specular[] = {0, 0, 0, 1};
+specularPower = 1;
+PixelShaderID = "Normal";
+VertexShaderID = "Basic";
