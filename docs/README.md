@@ -39,7 +39,7 @@
 ## Using the Bridge
 
 1. Stop in front of the gap with the engine running.
-2. As the driver or the commander, open the ACE self interaction menu and choose **Lay bridge**, or set a key under *Configure Addons*. The vehicle has to stand still until the bridge lies on the ground. It can drive off right away, the empty launcher folds on the move.
+2. As the driver or the commander, open the ACE self interaction menu and choose **Lay bridge**, or set a key under *Configure Addons*. The vehicle has to stand still until the bridge lies on the ground. It can drive off right away, the empty launcher folds on the move. The commander can turn out only while the bridge is off the vehicle, because it lies over the hatch.
 3. To pick a bridge up, drive up to one of its ends and choose **Pick up bridge**. If the vehicle is not lined up, a message says how far to move and turn.
 
 The banks may differ by up to 12 degrees of slope. The times are CBA settings: 60 seconds to lay the bridge and 12 seconds to fold the empty launcher by default.

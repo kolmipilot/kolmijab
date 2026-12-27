@@ -25,6 +25,10 @@
             <English>forward</English>
             <Polish>do przodu</Polish>
         </Key>
+        <Key ID="STR_KOLMIJAB_Bridge_HatchBlocked">
+            <English>The bridge lies over the hatch.</English>
+            <Polish>Nad włazem leży most.</Polish>
+        </Key>
         <Key ID="STR_KOLMIJAB_Bridge_JABBridge">
             <English>JAB bridge</English>
             <Polish>Most JAB</Polish>

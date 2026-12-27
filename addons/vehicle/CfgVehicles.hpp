@@ -427,7 +427,7 @@ class CfgVehicles {
                 gun = "commander_gun";
                 animationSourceBody = "commander_turret";
                 animationSourceGun = "commander_gun";
-                animationSourceHatch = "";
+                animationSourceHatch = "hatchCommander";
                 proxyType = "CPCommander";
                 proxyIndex = 1;
                 primaryGunner = 0;
@@ -451,15 +451,16 @@ class CfgVehicles {
                 memoryPointGunnerOptics = "commanderview";
                 gunnerOpticsModel = "\A3\weapons_f\reticle\Optics_Commander_02_F";
                 gunnerForceOptics = 0; // Sees his compartment first, the camera is the sight
-                forceHideGunner = 1; // The folded bridge lies over the hatch
-                canHideGunner = -1; // With 0 the game treats him as turned out and shows the outside of the hull
+                forceHideGunner = 0; // While the bridge lies over the hatch, the bridge addon keeps him in
+                canHideGunner = -1; // With 0 the game treats him as always turned out
                 viewGunnerInExternal = 0;
-                gunnerAction = "Commander_MBT_01_cannon_F_in";
+                gunnerAction = "commander_mbt3_out"; // Hands at the edge of the hatch
                 gunnerInAction = "Commander_MBT_01_cannon_F_in";
                 gunnerGetInAction = "GetInLow";
                 gunnerGetOutAction = "GetOutLow";
                 gunnerCompartments = "Compartment1";
                 LODTurnedIn = 1000;
+                LODTurnedOut = 0;
                 LODOpticsIn = 0;
                 turretInfoType = "RscOptics_MBT_01_commander";
                 class HitPoints {};
@@ -525,6 +526,7 @@ class CfgVehicles {
         EGVAR(bridge,gone) = "bridge_gone";
         EGVAR(bridge,pitch) = "bridge_pitch";
         EGVAR(bridge,points)[] = {"bridge_near", "bridge_far"}; // Memory points under the ends of the laid bridge
+        EGVAR(bridge,hatchTurret)[] = {0}; // Turret whose hatch is under the folded bridge
         EGVAR(bridge,maxPitch) = 12; // Degrees at 1 of the pitch source, see data\model.cfg
 
         class AnimationSources {
