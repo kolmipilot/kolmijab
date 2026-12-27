@@ -33,13 +33,6 @@ private _time = [GVAR(layTime), GVAR(stowTime)] select _isFree;
 private _speed = ANIMATION_PERIOD / _time;
 
 _vehicle setVariable [QGVAR(motion), _motion, true];
-if (_motion isEqualTo MOTION_PICK_UP) then { // The bridge comes back over the hatch
-    {
-        if ([_vehicle, _x] call FUNC(isHatchBlocked) && {isTurnedOut _x}) then {
-            [QGVAR(turnIn), [_vehicle, _x], _x] call CBA_fnc_targetEvent;
-        };
-    } forEach crew _vehicle;
-};
 [QGVAR(holdVehicle), [_vehicle, !_isFree], _vehicle] call CBA_fnc_targetEvent;
 _vehicle animateSource [_launch, _target, _speed];
 if (_target isEqualTo 0) then {

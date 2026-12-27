@@ -27,7 +27,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [x] Model the scissor bridge and the launcher from scratch, with woodland and sand paint.
 - [x] Detail levels, collision, driving and hit geometry, named points and animations.
 - [x] Commander's place in the hull under the cupola, with windows, consoles, camera picture and a live bridge screen. Seen in the game by kolmipilot.
-- [x] Hatch that opens over the commander. He can turn out while the bridge is off the vehicle, and goes in by himself before it comes back.
+- [x] Hatch that opens over the commander. He can turn out under the folded bridge too. The lid swings to the back, under the bridge.
 - [ ] Look at the turned out commander in the game: hands, height, lid.
 - [x] Remove the muzzle flash of the ABV's machine gun that hung over the cylinders.
 - [ ] Look at the model in the game: textures, distant detail levels, shadows, interior, and the blade and the bridge while they move (kolmipilot). Only renders and a server without a picture have been used so far.

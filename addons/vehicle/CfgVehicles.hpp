@@ -451,10 +451,10 @@ class CfgVehicles {
                 memoryPointGunnerOptics = "commanderview";
                 gunnerOpticsModel = "\A3\weapons_f\reticle\Optics_Commander_02_F";
                 gunnerForceOptics = 0; // Sees his compartment first, the camera is the sight
-                forceHideGunner = 0; // While the bridge lies over the hatch, the bridge addon keeps him in
+                forceHideGunner = 0;
                 canHideGunner = -1; // With 0 the game treats him as always turned out
                 viewGunnerInExternal = 0;
-                gunnerAction = "commander_mbt3_out"; // Hands at the edge of the hatch
+                gunnerAction = "commander_mbt3_out"; // Only the head and shoulders are out, there is a cross beam 0.46 m over the hatch
                 gunnerInAction = "Commander_MBT_01_cannon_F_in";
                 gunnerGetInAction = "GetInLow";
                 gunnerGetOutAction = "GetOutLow";
@@ -526,7 +526,6 @@ class CfgVehicles {
         EGVAR(bridge,gone) = "bridge_gone";
         EGVAR(bridge,pitch) = "bridge_pitch";
         EGVAR(bridge,points)[] = {"bridge_near", "bridge_far"}; // Memory points under the ends of the laid bridge
-        EGVAR(bridge,hatchTurret)[] = {0}; // Turret whose hatch is under the folded bridge
         EGVAR(bridge,maxPitch) = 12; // Degrees at 1 of the pitch source, see data\model.cfg
 
         class AnimationSources {

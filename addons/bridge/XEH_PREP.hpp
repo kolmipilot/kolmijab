@@ -14,7 +14,6 @@ PREP(getState);
 PREP(handleRequest);
 PREP(holdVehicle);
 PREP(initSettings);
-PREP(isHatchBlocked);
 PREP(isOccupied);
 PREP(notify);
 PREP(request);

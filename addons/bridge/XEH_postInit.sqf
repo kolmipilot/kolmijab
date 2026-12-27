@@ -9,22 +9,6 @@ if (isServer) then {
 // Raised where the vehicle is local
 [QGVAR(holdVehicle), LINKFUNC(holdVehicle)] call CBA_fnc_addEventHandler;
 
-// Raised where the unit is local
-[QGVAR(turnIn), {
-    params ["_vehicle", "_unit"];
-    _unit action ["TurnIn", _vehicle];
-}] call CBA_fnc_addEventHandler;
-
-// Sent back at once, before the hatch opens
-["Tank", "turnOut", {
-    params ["_vehicle", "_unit"];
-    if (!local _unit || {!([_vehicle, _unit] call FUNC(isHatchBlocked))}) exitWith {};
-    _unit action ["TurnIn", _vehicle];
-    if (_unit isEqualTo (call CBA_fnc_currentUnit)) then {
-        [LSTRING(HatchBlocked)] call FUNC(notify);
-    };
-}] call CBA_fnc_addClassEventHandler;
-
 // A new driver on another machine takes over the vehicle while the launcher works
 ["Tank", "Local", {
     params ["_vehicle", "_isLocal"];
