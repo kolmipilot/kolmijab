@@ -2,6 +2,11 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.1.0 - 2026-12-28
+
+- Cabin panels are now 3D: switches, knobs, gauges, lamps, radios, keyboards and screen frames
+- The notices record that the hull author's permission covers this mod
+
 ## 1.0.0 - 2026-12-28
 
 First release.

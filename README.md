@@ -3,7 +3,7 @@
 <h1 align="center">kolmipilot's Joint Assault Bridge</h1>
 <p align="center">
     <a href="https://github.com/kolmipilot/kolmijab/releases/latest">
-        <img src="https://img.shields.io/badge/Version-1.0.0-blue?style=flat-square" alt="kolmipilot's Joint Assault Bridge Version">
+        <img src="https://img.shields.io/badge/Version-1.1.0-blue?style=flat-square" alt="kolmipilot's Joint Assault Bridge Version">
     </a>
     <a href="https://github.com/kolmipilot/kolmijab/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmijab.svg?style=flat-square&label=Issues" alt="kolmipilot's Joint Assault Bridge Issues">
