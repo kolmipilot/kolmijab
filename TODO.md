@@ -27,6 +27,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [x] Model the scissor bridge and the launcher from scratch, with woodland and sand paint.
 - [x] Detail levels, collision, driving and hit geometry, named points and animations.
 - [x] Commander's place in the hull under the cupola, with windows, consoles, camera picture and a live bridge screen. Seen in the game by kolmipilot.
+- [x] Switches, knobs, gauges, lamps, radios, keyboards and screen frames on the driver's and commander's panels are real 3D parts instead of flat pictures; the layout and the screens are unchanged. Seen from every seat in the game (2026-12-28).
 - [x] Hatch that opens over the commander. He can turn out under the folded bridge too. The lid swings to the back, under the bridge.
 - [x] Stripes in the shadow from the hatch: the shadow mesh of its ring is one closed solid now.
 - [x] Look at the shadow around the hatch in the game. Seen by kolmipilot.
