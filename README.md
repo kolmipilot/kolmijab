@@ -3,7 +3,7 @@
 <h1 align="center">kolmipilot's Joint Assault Bridge</h1>
 <p align="center">
     <a href="https://github.com/kolmipilot/kolmijab/releases/latest">
-        <img src="https://img.shields.io/badge/Version-TMP_VERSION-blue?style=flat-square" alt="kolmipilot's Joint Assault Bridge Version">
+        <img src="https://img.shields.io/badge/Version-1.0.0-blue?style=flat-square" alt="kolmipilot's Joint Assault Bridge Version">
     </a>
     <a href="https://github.com/kolmipilot/kolmijab/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmijab.svg?style=flat-square&label=Issues" alt="kolmipilot's Joint Assault Bridge Issues">
@@ -13,7 +13,7 @@
         <img src="https://img.shields.io/steam/downloads/TMP_MOD_ID.svg?style=flat-square&label=Downloads" alt="kolmipilot's Joint Assault Bridge Downloads">
     </a>
     -->
-    <a href="https://github.com/kolmipilot/kolmijab/blob/master/LICENSE.md">
+    <a href="https://github.com/kolmipilot/kolmijab/blob/main/LICENSE.md">
         <img src="https://files.bistudio.com/public/05cc43a8-c3a7-4355-b138-1a6b5a557da8-1" alt="kolmipilot's Joint Assault Bridge License">
     </a>
     <br>
@@ -22,41 +22,41 @@
 </p>
 
 <p align="center">
-    <b>Requires the latest version of <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a></b>
+    <b>Requires <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a> and <a href="https://github.com/acemod/ACE3/releases/latest">ACE3</a></b>
 </p>
 
-**kolmipilot's Joint Assault Bridge** (KOLMIJAB) is an Arma 3 mod in early development. Its goal is to add the M1110 Joint Assault Bridge, an armoured bridge layer on an Abrams chassis with a bridge that other vehicles can really cross.
+**kolmipilot's Joint Assault Bridge** adds the M1110 Joint Assault Bridge to Arma 3, an armoured bridge layer on an Abrams chassis. Its scissor bridge is fully working: the crew lays it, tanks drive across, and the crew picks it up again from either end.
 
-> [!IMPORTANT]
-> The mod is only a project template so far. It adds nothing to the game yet.
+## Features
 
-## Current State
+* **Scissor bridge:** 19.2 m long. It unfolds from the vehicle, adapts to slopes of up to 12 degrees and carries tanks.
+* **Picked up from both ends:** Drive across and take the bridge along. Paint and damage are kept.
+* **Checks the ground:** The launcher refuses with a clear message if the ground, deep water or people are in the way.
+* **Two crew members:** Driver and commander, both with modelled places and live screens. Either of them can work the bridge.
+* **Damage by place:** A broken launcher does not start until it is repaired.
+* **Paint:** Woodland and sand.
 
-* **Framework:** Main and common addons, and empty vehicle and bridge addons, with CBA versioning and function registration.
-* **Vehicle and bridge:** Not started.
-* **Public release:** None.
+The vehicle has no weapons, like the real one.
 
-## Planned Features
+## Quick start
 
-* **Bridge layer:** A drivable tracked vehicle with a crew of two.
-* **Scissor bridge:** The crew lays the bridge over a gap, vehicles drive across, and the crew picks it up again from either end.
+1. Place **M1110 JAB** in Eden or Zeus under BLUFOR, NATO, Tanks.
+2. Stop at the edge of the gap, facing it, with the engine running.
+3. Open the ACE self interaction and choose **Lay bridge**. It takes 60 seconds by default. Do not move the vehicle.
+4. Back off once the bridge is down, then drive across.
 
-## Requirements
+The [guide](./docs/GUIDE.md) explains picking the bridge up and every message.
 
-* **Arma 3:** 2.20 or later
-* **CBA A3:** 3.19.0 or later
+## Known limits
 
-## Documentation
-
-* [HEMTT Guidelines](./docs/skills/hemtt/skill.md) - Checking, building and releasing the mod
-* [Arma 3 Guidelines](./docs/skills/arma3/skill.md) - SQF, configuration and engine integration
-* [CBA Guidelines](./docs/skills/cba/skill.md) - Events, settings and keybindings
-* [ACE3 Guidelines](./docs/skills/ace/skill.md) - Coding standards and ACE3 integration
-* [Template Guide](./docs/TEMPLATE-GUIDE.md) - Project template, tools and versioning
+* The bridge has been tested on dedicated servers with AI crews, but not yet with several players or with players who join a running mission.
+* AI drives around the bridge and not over it, unless a script gives it a path.
+* With ACE vehicle damage switched on, an AI crew may leave the vehicle after any real hit.
+* If the vehicle drives forward in the first seconds after laying, its blade passes through the bridge.
 
 ## Building
 
-Install [HEMTT](https://hemtt.dev/installation/index.html), then run these commands in the project folder:
+Install [HEMTT](https://hemtt.dev/installation/index.html) and Arma 3 Tools, then run these commands in the project folder:
 
 ```powershell
 hemtt check
@@ -65,14 +65,31 @@ hemtt build
 
 `hemtt check` validates the project. `hemtt build` creates a local test build in `.hemttout/build`.
 
+## Requirements
+
+* **Arma 3:** 2.20 or later, or newer if your ACE3 version asks for it
+* **CBA A3:** 3.19.0 or later
+* **ACE3**
+
+Everyone on a server needs the mod, and so does the server. The release contains the server key in `keys`.
+
+## Documentation
+
+* [Guide](./docs/GUIDE.md) - How to use the vehicle, settings, and notes for mission makers
+* [Changelog](./CHANGELOG.md)
+* [Specification](./SPECIFICATION.md) and [open work](./TODO.md)
+* For developers: [HEMTT](./docs/skills/hemtt/skill.md), [Arma 3](./docs/skills/arma3/skill.md), [CBA](./docs/skills/cba/skill.md), [ACE3](./docs/skills/ace/skill.md), [template and tools](./docs/TEMPLATE-GUIDE.md)
+
 ## Contributing
 
-For new contributors, see the [Contributing Setup & Guidelines](./.github/CONTRIBUTING.md).
+See the [Contributing Setup & Guidelines](./.github/CONTRIBUTING.md).
 
 ## Credits
+
+The hull is derived from ["M1150 ABV Breacher – US Army (WARNO mod)"](https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8) by [rran81](https://sketchfab.com/rran81), by way of kolmipilot's Assault Breacher Vehicle. The bridge, launcher, wheels, tracks and interior are kolmipilot's own work.
 
 Based on A3_Mod_Template by WOJTEK885. Includes header files from [CBA_A3](https://github.com/CBATeam/CBA_A3) and development tools derived from [ACE3](https://github.com/acemod/ACE3).
 
 ## License
 
-kolmipilot's Joint Assault Bridge is licensed under [APL-ND](./LICENSE.md). Some files come from other projects and keep their own licenses, see [Third-party notices](./THIRD-PARTY-NOTICES.md).
+kolmipilot's Joint Assault Bridge is licensed under [APL-ND](./LICENSE.md). The hull by rran81 is not covered by this license. Some files come from other projects and keep their own licenses, see [Third-party notices](./THIRD-PARTY-NOTICES.md).

@@ -15,7 +15,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [x] Run `hemtt check` on the template. No errors or warnings (2026-12-27).
 - [ ] Approve `SPECIFICATION.md` and answer its open questions (kolmipilot).
 - [ ] Logo `logo_kolmijab_ca.paa` (kolmipilot), then add it to `mod.cpp` and `.hemtt/project.toml`.
-- [ ] Create the private GitHub repository (kolmipilot, at the end). The links in the project already point to `kolmipilot/kolmijab`, which does not exist yet.
+- [x] Create the private GitHub repository `kolmipilot/kolmijab` (kolmipilot, 2026-12-27).
 - [x] Generate the Graphify graph with `graphify update .` and `graphify export obsidian`. Both are run by hand; no watcher was found running (2026-12-27).
 
 ## 2. Model
@@ -69,4 +69,8 @@ Checked on local dedicated servers without players (2026-12-27).
 ## 5. Release
 
 - [x] English and Polish texts.
-- [ ] Release with `python tools/release.py`, then replace the Workshop ID placeholder in `docs/README.md`.
+- [x] README, guide, changelog and Workshop description in `docs/` (2026-12-28).
+- [x] Version 1.0.0 and its signed release zip, built locally (2026-12-28). Not published.
+- [ ] Upload to the Steam Workshop (kolmipilot), then replace `TMP_MOD_ID` in `docs/README.md` and enable the badge.
+- [ ] Publish the GitHub repository and its release.
+- [ ] Before anything is public: written permission of rran81 that covers this second mod too (kolmipilot).

@@ -57,7 +57,7 @@ Prefix `z\kolmijab`, HEMTT and CBA, laid out like the ABV mod.
 | `bridge` | Bridge state, laying, retrieving, the laid bridge as an object. |
 | `vehicle` | Vehicle config, model, textures, crew. |
 
-`vehicle` depends on `bridge`, and `bridge` on `common`. `vehicle` and `bridge` are empty so far.
+`vehicle` depends on `bridge`, and `bridge` on `common`. How the finished bridge behaves is described in the [guide](docs/GUIDE.md).
 
 Rules taken over from the ABV mod [Proposed]: the server decides and checks requests, players who join late see the right state, no loops while nothing happens, tunable values are CBA settings, and all player-facing text is in `stringtable.xml` in English and Polish.
 

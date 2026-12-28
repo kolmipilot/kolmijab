@@ -1,0 +1,42 @@
+[h1]kolmipilot's Joint Assault Bridge[/h1]
+Adds the M1110 Joint Assault Bridge, an armoured bridge layer with a fully working bridge. Lay it, drive tanks across, and pick it up from the other side.
+
+[h2]Features[/h2]
+[list]
+[*]M1110 JAB in woodland and sand, with modelled places for driver and commander
+[*]Working 19.2 m scissor bridge that carries tanks
+[*]The bridge can be picked up from either end
+[*]Clear messages when the ground does not allow the bridge
+[*]Laying time from 10 to 300 seconds
+[/list]
+
+[h2]How to use it[/h2]
+[list]
+[*]Find it in Eden or Zeus under BLUFOR, NATO, Tanks
+[*]Stop at the edge of the gap with the engine running
+[*]ACE self interaction: Lay bridge
+[*]To take it back, drive up to either end and choose Pick up bridge
+[/list]
+
+[h2]Required mods[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=450814997]CBA_A3[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=463939057]ACE3[/url]
+[/list]
+
+[h2]Known limits[/h2]
+[list]
+[*]The bridge has been tested on dedicated servers with AI crews, but not yet with several players or with players who join a running mission.
+[*]AI drives around the bridge and not over it, unless a script gives it a path.
+[*]With ACE vehicle damage switched on, an AI crew may leave the vehicle after any real hit.
+[*]If the vehicle drives forward in the first seconds after laying, its blade passes through the bridge.
+[/list]
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/kolmipilot/kolmijab]Source code, guide and bug reports on GitHub[/url]
+[/list]
+
+[h2]Credits and license[/h2]
+Hull derived from "M1150 ABV Breacher – US Army (WARNO mod)" by [url=https://sketchfab.com/rran81]rran81[/url]: https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8
+Licensed under APL-ND. Do not reupload.

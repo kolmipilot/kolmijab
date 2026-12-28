@@ -11,8 +11,9 @@ HEMTT_VFS.join("mod.cpp")
     .write(modcpp);
 print("mod.cpp version set to " + HEMTT.project().version());
 
-// Stamp the version into the build's README as well
-let readme = HEMTT_VFS.join("README.md")
+// The build gets the maintained README from docs, with the version filled in.
+// The one in the root is the copy of the last release and can be out of date
+let readme = HEMTT_RFS.join("docs").join("README.md")
     .open_file()
     .read();
 readme.replace("TMP_VERSION",
