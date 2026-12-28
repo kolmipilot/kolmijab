@@ -81,10 +81,9 @@ The original model is available at:
 
 https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8
 
-It is listed on Sketchfab under the Free Standard license. The author gave
-permission for kolmipilot's Assault Breacher Vehicle, on condition of credit.
-Whether that permission also covers this mod has not been confirmed. The hull is
-not covered by the license in `LICENSE.md`. It was converted to P3D, simplified
+It is listed on Sketchfab under the Free Standard license and is used here with
+the author's permission, on condition of credit. The hull is not covered by the
+license in `LICENSE.md`. It was converted to P3D, simplified
 and rotated, and the parts for mine clearing were removed.
 
 The bridge, the launcher, the wheels, the tracks, the driver's place and their

@@ -44,7 +44,7 @@ The length of 9.83 m with the bridge is shorter than the folded bridge itself, s
 
 - **[Decided] 2026-12-27.** Part of the model comes from the ABV mod. The bridge is modelled from scratch.
 - **[Decided] 2026-12-27.** Modelling starts only after kolmipilot has supplied screenshots of the JAB.
-- **Licence.** The ABV hull is derived from rran81's model, used with the author's permission as reported by kolmipilot. Whether that permission covers a second mod is not known. Settle this before release and add the credit to `THIRD-PARTY-NOTICES.md` together with the first part that is taken over.
+- **Licence.** The ABV hull is derived from rran81's model, used with the author's permission as reported by kolmipilot, who confirmed on 2026-12-28 that it covers this mod too. The credit is in `THIRD-PARTY-NOTICES.md`.
 
 ## 4. Architecture
 
@@ -76,7 +76,7 @@ Rules taken over from the ABV mod [Proposed]: the server decides and checks requ
 | Q2 | Is ACE3 required? It is also undecided in the ABV mod. | Same answer as for the ABV |
 | Q3 | Real laying time of 3 to 5 minutes, or shorter? | Shorter by default, as a setting |
 | Q4 | Can the bridge be destroyed? | Yes |
-| Q5 | Does rran81's permission cover this mod? | Not known |
+| Q5 | Does rran81's permission cover this mod? | **Decided 2026-12-28:** yes, confirmed by kolmipilot |
 
 ## 7. Sources
 

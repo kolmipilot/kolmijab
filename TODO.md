@@ -22,7 +22,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 
 - [x] Supply pictures of the JAB (kolmipilot, 2026-12-27). They are in `models/`, which Git ignores.
 - [x] Dimensions of the vehicle and the bridge. The laid bridge is 19.2 m long.
-- [ ] Find out whether rran81's permission covers this mod. Hull parts of that model are now in `addons/vehicle/data`, so settle it before anything is published.
+- [x] Find out whether rran81's permission covers this mod. It does, confirmed by kolmipilot (2026-12-28).
 - [x] Take hull, running gear, tracks and driver's place from the ABV.
 - [x] Model the scissor bridge and the launcher from scratch, with woodland and sand paint.
 - [x] Detail levels, collision, driving and hit geometry, named points and animations.
@@ -73,4 +73,4 @@ Checked on local dedicated servers without players (2026-12-27).
 - [x] Version 1.0.0 and its signed release zip, built locally (2026-12-28). Not published.
 - [x] Upload to the Steam Workshop (kolmipilot), item 3865308529, with the link and badge in the README (2026-12-28).
 - [ ] Publish the GitHub repository and its release.
-- [ ] Before anything is public: written permission of rran81 that covers this second mod too (kolmipilot).
+- [ ] Keep a copy of rran81's written permission (kolmipilot).

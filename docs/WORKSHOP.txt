@@ -39,5 +39,5 @@ Adds the M1110 Joint Assault Bridge, an armoured bridge layer with a fully worki
 [/list]
 
 [h2]Credits and license[/h2]
-Hull derived from "M1150 ABV Breacher – US Army (WARNO mod)" by [url=https://sketchfab.com/rran81]rran81[/url]: https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8
+Hull derived from "M1150 ABV Breacher – US Army (WARNO mod)" by [url=https://sketchfab.com/rran81]rran81[/url], used with permission: https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8
 Licensed under APL-ND. Do not reupload.
