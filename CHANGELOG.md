@@ -2,6 +2,10 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.1.1 - 2026-12-28
+
+- New icon
+
 ## 1.1.0 - 2026-12-28
 
 - Cabin panels are now 3D: switches, knobs, gauges, lamps, radios, keyboards and screen frames

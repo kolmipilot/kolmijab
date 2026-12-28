@@ -11,6 +11,7 @@ git_hash = 0
 include = [
     "mod.cpp",
     "meta.cpp",
+    "logo_kolmijab_ca.paa",
     "LICENSE.md",
     "README.md",
     "THIRD-PARTY-NOTICES.md",

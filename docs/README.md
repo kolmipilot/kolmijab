@@ -1,5 +1,9 @@
 <!-- markdownlint-disable MD033 -->
 
+<p align="center">
+    <img src="./logo_kolmijab_ca.png" width="320" alt="Logo">
+</p>
+
 <h1 align="center">kolmipilot's Joint Assault Bridge</h1>
 <p align="center">
     <a href="https://github.com/kolmipilot/kolmijab/releases/latest">
