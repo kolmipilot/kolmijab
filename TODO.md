@@ -71,6 +71,6 @@ Checked on local dedicated servers without players (2026-12-27).
 - [x] English and Polish texts.
 - [x] README, guide, changelog and Workshop description in `docs/` (2026-12-28).
 - [x] Version 1.0.0 and its signed release zip, built locally (2026-12-28). Not published.
-- [ ] Upload to the Steam Workshop (kolmipilot), then replace `TMP_MOD_ID` in `docs/README.md` and enable the badge.
+- [x] Upload to the Steam Workshop (kolmipilot), item 3865308529, with the link and badge in the README (2026-12-28).
 - [ ] Publish the GitHub repository and its release.
 - [ ] Before anything is public: written permission of rran81 that covers this second mod too (kolmipilot).

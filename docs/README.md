@@ -8,11 +8,9 @@
     <a href="https://github.com/kolmipilot/kolmijab/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmijab.svg?style=flat-square&label=Issues" alt="kolmipilot's Joint Assault Bridge Issues">
     </a>
-    <!-- Enable after the first Steam Workshop upload and replace TMP_MOD_ID:
-    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=TMP_MOD_ID">
-        <img src="https://img.shields.io/steam/downloads/TMP_MOD_ID.svg?style=flat-square&label=Downloads" alt="kolmipilot's Joint Assault Bridge Downloads">
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3865308529">
+        <img src="https://img.shields.io/steam/downloads/3865308529.svg?style=flat-square&label=Downloads" alt="kolmipilot's Joint Assault Bridge Downloads">
     </a>
-    -->
     <a href="https://github.com/kolmipilot/kolmijab/blob/main/LICENSE.md">
         <img src="https://files.bistudio.com/public/05cc43a8-c3a7-4355-b138-1a6b5a557da8-1" alt="kolmipilot's Joint Assault Bridge License">
     </a>
@@ -26,6 +24,8 @@
 </p>
 
 **kolmipilot's Joint Assault Bridge** adds the M1110 Joint Assault Bridge to Arma 3, an armoured bridge layer on an Abrams chassis. Its scissor bridge is fully working: the crew lays it, tanks drive across, and the crew picks it up again from either end.
+
+The vehicle is also part of [kolmipilot's Combat Engineering Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=3865304707), a pack of three vehicles. You need either the pack or this mod, not both.
 
 ## Features
 

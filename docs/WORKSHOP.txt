@@ -35,6 +35,7 @@ Adds the M1110 Joint Assault Bridge, an armoured bridge layer with a fully worki
 [h2]Links[/h2]
 [list]
 [*][url=https://github.com/kolmipilot/kolmijab]Source code, guide and bug reports on GitHub[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865304707]kolmipilot's Combat Engineering Vehicles, a pack with this vehicle and two others. You need either the pack or this mod, not both[/url]
 [/list]
 
 [h2]Credits and license[/h2]
