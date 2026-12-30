@@ -1,0 +1,51 @@
+version=54;
+binarizationWanted=0;
+sourceName="menu_test";
+addons[]={"A3_Characters_F"};
+randomSeed=1;
+class Mission
+{
+	class Intel
+	{
+		startWeather=0;
+		forecastWeather=0;
+		year=2035;
+		month=6;
+		day=24;
+		hour=10;
+		minute=0;
+	};
+	class Entities
+	{
+		items=1;
+		class Item0
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={1990,5,1990};
+					};
+					side="West";
+					flags=7;
+					class Attributes
+					{
+						isPlayer=1;
+					};
+					id=1;
+					type="B_crew_F";
+				};
+			};
+			class Attributes
+			{
+			};
+			id=0;
+		};
+	};
+};

@@ -64,8 +64,11 @@ Checked on local dedicated servers without players (2026-12-27).
 - [ ] Find out why one of about 35 test runs on slopes put no bridge down. It did not happen again in 29 runs that logged the reason.
 - [ ] AI drives around the bridge instead of over it unless a script gives it a path.
 - [x] A broken launcher does not start until it is repaired. One that breaks while it moves still finishes.
-- [ ] Test the menu entries, the key, the messages and the vehicle being held in place with a player.
-- [ ] Test with several players, a change of driver and a late joiner.
+- [x] ACE3 is no longer required. Without it the bridge is worked from the action menu, with it from the ACE self interaction as before (2026-12-30).
+- [x] Menu test for every release: `hemtt launch menu_test` and `hemtt launch menu_test_no_ace`. A player uses the entries and the key from both seats. All 18 cases have to pass (2026-12-30).
+- [x] Late joiner on a local server: laid bridge, menu and key, with and without ACE (2026-12-30).
+- [ ] Test with several players and a change of driver.
+- [ ] On a server the commander can start the launcher with the engine off if nobody sits in the driver's seat: the server still takes the engine for running. The driver is refused as intended (2026-12-30).
 
 ## 5. Release
 

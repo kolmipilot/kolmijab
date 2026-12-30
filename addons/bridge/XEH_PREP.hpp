@@ -1,4 +1,5 @@
 PREP(addActions);
+PREP(addMenuActions);
 PREP(canCancel);
 PREP(canLay);
 PREP(canOperate);

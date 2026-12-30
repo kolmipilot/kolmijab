@@ -18,6 +18,7 @@
 params ["_vehicle"];
 
 if (!isText (configOf _vehicle >> QGVAR(object))) exitWith {};
+if (!EGVAR(common,hasACE)) exitWith {[_vehicle] call FUNC(addMenuActions)};
 
 {
     _x params ["_motion", "_name", "_condition"];

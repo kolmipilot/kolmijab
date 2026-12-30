@@ -31,15 +31,16 @@ if (hasInterface) then {
         QGVAR(key),
         [LLSTRING(Key), LLSTRING(Key_Tooltip)],
         {
-            private _vehicle = vehicle ACE_player;
+            private _unit = call CBA_fnc_currentUnit;
+            private _vehicle = vehicle _unit;
             private _motion = switch (true) do {
-                case ([_vehicle, ACE_player] call FUNC(canLay)): {MOTION_LAY};
-                case ([_vehicle, ACE_player] call FUNC(canPickUp)): {MOTION_PICK_UP};
-                case ([_vehicle, ACE_player] call FUNC(canCancel)): {MOTION_STOW};
+                case ([_vehicle, _unit] call FUNC(canLay)): {MOTION_LAY};
+                case ([_vehicle, _unit] call FUNC(canPickUp)): {MOTION_PICK_UP};
+                case ([_vehicle, _unit] call FUNC(canCancel)): {MOTION_STOW};
                 default {""};
             };
             if (_motion isEqualTo "") exitWith {false};
-            [_vehicle, ACE_player, _motion] call FUNC(request);
+            [_vehicle, _unit, _motion] call FUNC(request);
             true
         },
         "",

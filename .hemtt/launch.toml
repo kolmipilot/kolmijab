@@ -37,3 +37,29 @@ extends = "cup"
 workshop = [
     "1369691841", # CFP
 ]
+
+# Every function of the vehicle from its menu, before every release: once with ACE, once without
+[menu_test]
+binarize = true
+file_patching = false
+workshop = [
+    "450814997",  # CBA_A3
+    "463939057",  # ace
+]
+mission = "menu_test.VR"
+
+[menu_test_no_ace]
+binarize = true
+file_patching = false
+workshop = [
+    "450814997",  # CBA_A3
+]
+mission = "menu_test.VR"
+
+# To play without ACE
+[no_ace]
+binarize = true
+file_patching = false
+workshop = [
+    "450814997",  # CBA_A3
+]

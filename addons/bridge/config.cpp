@@ -9,7 +9,6 @@ class CfgPatches {
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
             "kolmijab_common",
-            "ace_interact_menu",
             "A3_Structures_F"
         };
         units[] = {"kolmijab_bridge", "kolmijab_bridge_sand"};

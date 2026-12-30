@@ -18,6 +18,7 @@
 #define BRIDGE_SELECTION "camo_bridge" // Same name on the vehicle and on the laid bridge
 #define TREAD_OFFSET 1.24 // From the middle line to the middle of a treadway
 
+#define LAST_PRIORITY -10 // Below every other entry of the action menu, so that no single click starts the launcher
 #define ANIMATION_PERIOD 60 // animPeriod of the launch source in the vehicle config
 #define PITCH_PHASE 0.5 // Of the launch source, a little after the bridge stands upright
 #define CHECK_INTERVAL 0.1 // Seconds
