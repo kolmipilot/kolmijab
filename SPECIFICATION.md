@@ -88,7 +88,7 @@ ACE vehicle damage does not see this vehicle. What gets lost with it: chance fir
 | # | Question | Draft assumes |
 |---|---|---|
 | Q1 | M1110 or M1074 in the vehicle's name? | M1110 |
-| Q2 | Is ACE3 required? It is also undecided in the ABV mod. | Same answer as for the ABV |
+| Q2 | Is ACE3 required? It is also undecided in the ABV mod. | **Decided 2026-12-30:** optional, as for the ABV |
 | Q3 | Real laying time of 3 to 5 minutes, or shorter? | Shorter by default, as a setting |
 | Q4 | Can the bridge be destroyed? | Yes |
 | Q5 | Does rran81's permission cover this mod? | **Decided 2026-12-28:** yes, confirmed by kolmipilot |

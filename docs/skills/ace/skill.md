@@ -4,7 +4,7 @@
 
 This skill defines mandatory coding, architectural and development guidelines for the current Arma 3 mod repository.
 
-The project uses ACE3 and CBA as dependencies. Development should follow the project's own conventions while remaining compatible with the architecture and APIs of these frameworks.
+CBA is a required dependency of the project, ACE3 an optional one. Development should follow the project's own conventions while remaining compatible with the architecture and APIs of these frameworks.
 
 The guidelines are inspired by ACE3 Coding Guidelines but adapted to this project's namespace, macros, addon structure and development workflow.
 
@@ -71,7 +71,7 @@ STR_<PROJECT_NAMESPACE>_COMPONENT_Interaction
 
 ## 1.3 ACE3 Namespace Exception
 
-ACE3 is a mandatory dependency of this mod.
+ACE3 is an optional dependency of this mod. Every function must also work without it.
 
 **ACE3 identifiers must retain their original ACE namespace.**
 
@@ -108,7 +108,7 @@ For example, an interaction implemented by this mod should use `<PROJECT_NAMESPA
 
 # 2. ACE3 as a Development Reference
 
-ACE3 is an official dependency and an important reference for this project.
+ACE3 is an optional dependency and an important reference for this project.
 
 ## 2.1 Official Source Repository
 
@@ -614,11 +614,11 @@ Follow the existing project template for exact declarations and ordering.
 
 ## 6.1 Dependencies
 
-The mod depends on ACE3 and CBA.
+The mod depends on CBA. ACE3 is optional: no addon may list an ACE3 addon in `requiredAddons`, and scripts check that ACE3 is loaded before they call it.
 
 When an addon directly uses functionality from another addon, declare the appropriate dependency in `CfgPatches.requiredAddons`.
 
-Do not assume that another addon is available merely because ACE3 is a dependency.
+Do not assume that another addon is available merely because ACE3 is loaded.
 
 Check the actual ACE3 addon configuration to identify the correct `CfgPatches` class.
 

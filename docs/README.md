@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-    <b>Requires <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a> and <a href="https://github.com/acemod/ACE3/releases/latest">ACE3</a></b>
+    <b>Requires <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a></b>. Works with and without <a href="https://github.com/acemod/ACE3/releases/latest">ACE3</a>
 </p>
 
 **kolmipilot's Joint Assault Bridge** adds the M1110 Joint Assault Bridge to Arma 3, an armoured bridge layer on an Abrams chassis. Its scissor bridge is fully working: the crew lays it, tanks drive across, and the crew picks it up again from either end.
@@ -46,14 +46,14 @@ The vehicle has no weapons, like the real one.
 
 1. Place **M1110 JAB** in Eden or Zeus under BLUFOR, NATO, Tanks.
 2. Stop at the edge of the gap, facing it. The engine may be off.
-3. Open the ACE self interaction and choose **Lay bridge**. It takes 60 seconds by default. Do not move the vehicle.
+3. Open the ACE self interaction, or the action menu (mouse wheel) if you play without ACE, and choose **Lay bridge**. It takes 60 seconds by default. Do not move the vehicle.
 4. Back off once the bridge is down, then drive across.
 
 The [guide](./docs/GUIDE.md) explains picking the bridge up and every message.
 
 ## Known limits
 
-* The bridge has been tested on dedicated servers with AI crews, but not yet with several players or with players who join a running mission.
+* The bridge has been tested on a dedicated server with AI crews and with one player who joined a running mission, but not yet with several players at once.
 * AI drives around the bridge and not over it, unless a script gives it a path.
 * If the vehicle drives forward in the first seconds after laying, its blade passes through the bridge.
 
@@ -68,11 +68,13 @@ hemtt build
 
 `hemtt check` validates the project. `hemtt build` creates a local test build in `.hemttout/build`.
 
+The models of the vehicle and of the bridge are not in this repository because of their size. They are only in the release packages on GitHub and Steam.
+
 ## Requirements
 
-* **Arma 3:** 2.20 or later, or newer if your ACE3 version asks for it
+* **Arma 3:** 2.20 or later, or newer if you use an ACE3 version that asks for it
 * **CBA A3:** 3.19.0 or later
-* **ACE3**
+* **ACE3:** optional. With it, the functions are in its interaction menu, and its repair and cargo systems work with the vehicle
 
 Everyone on a server needs the mod, and so does the server. The release contains the server key in `keys`.
 
@@ -89,7 +91,7 @@ See the [Contributing Setup & Guidelines](./.github/CONTRIBUTING.md).
 
 ## Credits
 
-The hull is derived from ["M1150 ABV Breacher – US Army (WARNO mod)"](https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8) by [rran81](https://sketchfab.com/rran81), by way of kolmipilot's Assault Breacher Vehicle, used with the author's permission. The bridge, launcher, wheels, tracks and interior are kolmipilot's own work.
+The hull is derived from ["M1150 ABV Breacher – US Army (WARNO mod)"](https://sketchfab.com/3d-models/m1150-abv-breacher-us-army-warno-mod-5e24a82f057c428882719ef7379de3e8) by [rran81](https://sketchfab.com/rran81). The bridge, launcher, wheels, tracks and interior are kolmipilot's own work.
 
 Based on A3_Mod_Template by WOJTEK885. Includes header files from [CBA_A3](https://github.com/CBATeam/CBA_A3) and development tools derived from [ACE3](https://github.com/acemod/ACE3).
 

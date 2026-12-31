@@ -24,7 +24,7 @@ private _find = {
 };
 private _fromIndex = [_from] call _find;
 private _toIndex = [_to] call _find;
-if (_fromIndex == -1 || {_toIndex == -1}) exitWith {};
+if (_fromIndex == -1 || _toIndex == -1) exitWith {};
 
 private _texture = getObjectTextures _from param [_fromIndex, ""];
 private _material = getObjectMaterials _from param [_fromIndex, ""];

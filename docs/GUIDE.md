@@ -1,6 +1,6 @@
 # Guide: M1110 Joint Assault Bridge
 
-Driver and commander can both work the bridge, from the **ACE self interaction menu** or with one key.
+Driver and commander can both work the bridge, from the **ACE self interaction menu** or with one key. Without ACE the same entries are in the **action menu** of the game (mouse wheel). Laying and picking up stand at its end, so that nobody starts them by accident.
 
 ## Laying the bridge
 
@@ -77,6 +77,6 @@ To send AI over the bridge, give the driver a path with `setDriveOnPath`.
 
 ## Known limits
 
-- The bridge has been tested on dedicated servers with AI crews, but not yet with several players or with players who join a running mission.
+- The bridge has been tested on a dedicated server with AI crews and with one player who joined a running mission, but not yet with several players at once.
 - AI drives around the bridge and not over it, unless a script gives it a path.
 - If the vehicle drives forward in the first seconds after laying, its blade passes through the bridge.

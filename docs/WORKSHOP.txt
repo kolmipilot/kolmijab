@@ -14,19 +14,19 @@ Adds the M1110 Joint Assault Bridge, an armoured bridge layer with a fully worki
 [list]
 [*]Find it in Eden or Zeus under BLUFOR, NATO, Tanks
 [*]Stop at the edge of the gap, facing it
-[*]ACE self interaction: Lay bridge
+[*]ACE self interaction, or action menu (mouse wheel) without ACE: Lay bridge
 [*]To take it back, drive up to either end and choose Pick up bridge
 [/list]
 
 [h2]Required mods[/h2]
 [list]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=450814997]CBA_A3[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=463939057]ACE3[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=463939057]ACE3[/url] (optional)
 [/list]
 
 [h2]Known limits[/h2]
 [list]
-[*]The bridge has been tested on dedicated servers with AI crews, but not yet with several players or with players who join a running mission.
+[*]The bridge has been tested on a dedicated server with AI crews and with one player who joined a running mission, but not yet with several players at once.
 [*]AI drives around the bridge and not over it, unless a script gives it a path.
 [*]If the vehicle drives forward in the first seconds after laying, its blade passes through the bridge.
 [/list]
