@@ -32,6 +32,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [x] Hatch that opens over the commander. He can turn out under the folded bridge too. The lid swings to the back, under the bridge.
 - [x] Stripes in the shadow from the hatch: the shadow mesh of its ring is one closed solid now.
 - [x] Look at the shadow around the hatch in the game. Seen by kolmipilot.
+- [x] The driver no longer sees the ground through the front of the hull when turned out. The wall of the hatch well and the raised ring were missing, all detail levels and both paints (2026-12-31).
 - [x] Collision with buildings: the folded launcher stops the vehicle, the bridge only while it is on the vehicle.
 - [x] Frame in Eden fits the vehicle.
 - [x] 3.5 s freeze when the vehicle is first placed after `hemtt launch`: file patching loads the raw model. Off in `.hemtt/launch.toml`.
