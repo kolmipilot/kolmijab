@@ -1,4 +1,11 @@
+PREP(applyHit);
+PREP(getAmmoData);
+PREP(getWholeDamage);
+PREP(handleDamage);
 PREP(handleDammaged);
+PREP(handleHitPart);
+PREP(setWholeDamage);
+PREP(woundUnit);
 PREP(startScreen);
 PREP(updateCommanderScreen);
 PREP(updateDriverScreen);

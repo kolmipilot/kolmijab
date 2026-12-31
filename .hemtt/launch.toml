@@ -56,6 +56,24 @@ workshop = [
 ]
 mission = "menu_test.VR"
 
+# Damage of rockets, mines and bullets, before every release: once with ACE, once without
+[damage_test]
+binarize = true
+file_patching = false
+workshop = [
+    "450814997",  # CBA_A3
+    "463939057",  # ace
+]
+mission = "damage_test.VR"
+
+[damage_test_no_ace]
+binarize = true
+file_patching = false
+workshop = [
+    "450814997",  # CBA_A3
+]
+mission = "damage_test.VR"
+
 # To play without ACE
 [no_ace]
 binarize = true

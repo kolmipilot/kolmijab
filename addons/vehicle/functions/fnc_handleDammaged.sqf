@@ -27,4 +27,4 @@ if (!local _vehicle || {!alive _vehicle} || _damage < MAX_HULL_DAMAGE || _hitPoi
 TRACE_3("hull broken",_vehicle,_damage,_shooter);
 
 // Only the server can name the one who did it
-[QGVAR(destroy), [_vehicle, _shooter]] call CBA_fnc_serverEvent;
+[QGVAR(destroy), [_vehicle, _shooter, _shooter]] call CBA_fnc_serverEvent;

@@ -116,17 +116,13 @@ class CfgVehicles {
         armorStructural = 4;
         damageResistance = 0.02;
         crewVulnerable = 0;
+        crewExplosionProtection = 0.9999; // As in the tanks of the game. Tank_F has 0.9995, with which a mine kills the crew
 
-        // With ACE vehicle damage switched on, ACE decides what each hit does. There is no ammunition on board that could go off
-        ace_vehicle_damage_hullDetonationProb = 0;
-        ace_vehicle_damage_turretDetonationProb = 0;
-        ace_vehicle_damage_engineDetonationProb = 0;
-        ace_vehicle_damage_hullFireProb = 0.5;
-        ace_vehicle_damage_turretFireProb = 0;
-        ace_vehicle_damage_engineFireProb = 0.5;
-        ace_vehicle_damage_detonationDuringFireProb = 0.1;
-        // ACE leaves parts alone that it does not know. As a wheel, the launcher simply takes the damage of the hit
-        ace_vehicle_damage_hitpointAlias[] = {{"wheel", {"HitLauncher"}}};
+        // Steel in millimetres: front, side, rear, top. What is left of a hit behind the plate does the damage, see fnc_applyHit
+        GVAR(plates)[] = {420, 100, 90, 40};
+        GVAR(zones)[] = {{"jab_", "HitLauncher", {100, 100, 90, 40}}}; // Component of the fire geometry, hit point, plates
+        GVAR(engineEnd) = -1.6; // The engine compartment reaches from the rear to here
+        GVAR(trackTop) = -1.17;
         ace_cookoff_cookoffSelections[] = {"hatch_commander", "hatch_driver"};
 
         // Driving
@@ -392,7 +388,7 @@ class CfgVehicles {
             class HitHull: HitHull {
                 name = "hit_hull";
                 visual = "-";
-                armor = 1.15; // Two hits of an RPG-7 or an NLAW, one is not enough even for a MAAWS
+                armor = 1.15;
                 radius = 0.4;
                 passThrough = 1;
                 explosionShielding = 0.2;
@@ -401,7 +397,7 @@ class CfgVehicles {
             class HitEngine: HitEngine {
                 name = "hit_engine";
                 visual = "-";
-                armor = 0.65; // One hit of an RPG-7 stops it
+                armor = 0.65;
                 radius = 0.35;
                 passThrough = 1;
                 explosionShielding = 0.2;
