@@ -68,6 +68,8 @@ hemtt build
 
 `hemtt check` validates the project. `hemtt build` creates a local test build in `.hemttout/build`.
 
+The models of the vehicle and of the bridge are not in this repository because of their size. They are only in the release packages on GitHub and Steam.
+
 ## Requirements
 
 * **Arma 3:** 2.20 or later, or newer if your ACE3 version asks for it

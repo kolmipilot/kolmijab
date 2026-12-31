@@ -20,5 +20,11 @@ jobs:
       - name: Setup HEMTT
         uses: arma-actions/hemtt@v1
 
+      # The models are not in the repository, and the check only needs to find the files
+      - name: Create placeholders for the models
+        run: |
+          echo "placeholder" > addons/vehicle/data/kolmijab_jab.p3d
+          echo "placeholder" > addons/bridge/data/kolmijab_bridge.p3d
+
       - name: Run HEMTT check
         run: hemtt check --error-on-all --pedantic

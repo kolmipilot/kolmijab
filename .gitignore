@@ -29,3 +29,7 @@ graphify-out/
 
 # Reference pictures, not part of the mod
 models/
+
+# The models of the vehicle and of the bridge are too large for GitHub. They are only in the release packages
+/addons/vehicle/data/kolmijab_jab.p3d
+/addons/bridge/data/kolmijab_bridge.p3d
