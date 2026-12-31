@@ -27,12 +27,11 @@ class CfgVehicles {
         editorSubcategory = "EdSubcat_Tanks";
         model = QPATHTOF(data\kolmijab_jab.p3d);
         editorPreview = QPATHTOF(data\preview_jab.jpg);
-        hiddenSelections[] = {"screen_dash", "screen_status", "camo_hull_1", "camo_hull_2", "camo_hull_3", "camo_hull_4", "camo_gear", "camo_launcher", "camo_bridge"};
+        hiddenSelections[] = {"screen_dash", "screen_status", "camo_hull", "camo_gear", "camo_launcher", "camo_bridge"};
         hiddenSelectionsTextures[] = {
             "#(rgb,1024,1024,1)ui('kolmijab_vehicle_driverScreen','kolmijab_vehicle_driverScreen','ca')",
             "#(rgb,1024,1024,1)ui('kolmijab_vehicle_commanderScreen','kolmijab_vehicle_commanderScreen','ca')",
-            QPATHTOF(data\jab_hull_1_co.paa), QPATHTOF(data\jab_hull_2_co.paa),
-            QPATHTOF(data\jab_hull_3_co.paa), QPATHTOF(data\jab_hull_4_co.paa),
+            QPATHTOF(data\jab_hull_co.paa),
             QPATHTOF(data\jab_gear_co.paa), QPATHTOF(data\jab_launcher_co.paa),
             QPATHTOEF(bridge,data\jab_bridge_co.paa)
         };
@@ -43,15 +42,13 @@ class CfgVehicles {
                 textures[] = {
                     "#(rgb,1024,1024,1)ui('kolmijab_vehicle_driverScreen','kolmijab_vehicle_driverScreen','ca')",
                     "#(rgb,1024,1024,1)ui('kolmijab_vehicle_commanderScreen','kolmijab_vehicle_commanderScreen','ca')",
-                    QPATHTOF(data\jab_hull_1_co.paa), QPATHTOF(data\jab_hull_2_co.paa),
-                    QPATHTOF(data\jab_hull_3_co.paa), QPATHTOF(data\jab_hull_4_co.paa),
+                    QPATHTOF(data\jab_hull_co.paa),
                     QPATHTOF(data\jab_gear_co.paa), QPATHTOF(data\jab_launcher_co.paa),
                     QPATHTOEF(bridge,data\jab_bridge_co.paa)
                 };
                 materials[] = {
                     "", "", // The screens keep their own
-                    QPATHTOF(data\jab_hull_1.rvmat), QPATHTOF(data\jab_hull_2.rvmat),
-                    QPATHTOF(data\jab_hull_3.rvmat), QPATHTOF(data\jab_hull_4.rvmat),
+                    QPATHTOF(data\jab_hull.rvmat),
                     QPATHTOF(data\jab_gear.rvmat), QPATHTOF(data\jab_launcher.rvmat),
                     QPATHTOEF(bridge,data\jab_bridge.rvmat)
                 };
@@ -62,15 +59,13 @@ class CfgVehicles {
                 textures[] = {
                     "#(rgb,1024,1024,1)ui('kolmijab_vehicle_driverScreen','kolmijab_vehicle_driverScreen','ca')",
                     "#(rgb,1024,1024,1)ui('kolmijab_vehicle_commanderScreen','kolmijab_vehicle_commanderScreen','ca')",
-                    QPATHTOF(data\jab_hull_1_sand_co.paa), QPATHTOF(data\jab_hull_2_sand_co.paa),
-                    QPATHTOF(data\jab_hull_3_sand_co.paa), QPATHTOF(data\jab_hull_4_sand_co.paa),
+                    QPATHTOF(data\jab_hull_sand_co.paa),
                     QPATHTOF(data\jab_gear_sand_co.paa), QPATHTOF(data\jab_launcher_sand_co.paa),
                     QPATHTOEF(bridge,data\jab_bridge_sand_co.paa)
                 };
                 materials[] = {
                     "", "", // The screens keep their own
-                    QPATHTOF(data\jab_hull_1_sand.rvmat), QPATHTOF(data\jab_hull_2_sand.rvmat),
-                    QPATHTOF(data\jab_hull_3_sand.rvmat), QPATHTOF(data\jab_hull_4_sand.rvmat),
+                    QPATHTOF(data\jab_hull_sand.rvmat),
                     QPATHTOF(data\jab_gear_sand.rvmat), QPATHTOF(data\jab_launcher_sand.rvmat),
                     QPATHTOEF(bridge,data\jab_bridge_sand.rvmat)
                 };
@@ -585,15 +580,13 @@ class CfgVehicles {
         hiddenSelectionsTextures[] = {
             "#(rgb,1024,1024,1)ui('kolmijab_vehicle_driverScreen','kolmijab_vehicle_driverScreen','ca')",
             "#(rgb,1024,1024,1)ui('kolmijab_vehicle_commanderScreen','kolmijab_vehicle_commanderScreen','ca')",
-            QPATHTOF(data\jab_hull_1_sand_co.paa), QPATHTOF(data\jab_hull_2_sand_co.paa),
-            QPATHTOF(data\jab_hull_3_sand_co.paa), QPATHTOF(data\jab_hull_4_sand_co.paa),
+            QPATHTOF(data\jab_hull_sand_co.paa),
             QPATHTOF(data\jab_gear_sand_co.paa), QPATHTOF(data\jab_launcher_sand_co.paa),
             QPATHTOEF(bridge,data\jab_bridge_sand_co.paa)
         };
         hiddenSelectionsMaterials[] = {
             "", "", // The screens keep their own
-            QPATHTOF(data\jab_hull_1_sand.rvmat), QPATHTOF(data\jab_hull_2_sand.rvmat),
-            QPATHTOF(data\jab_hull_3_sand.rvmat), QPATHTOF(data\jab_hull_4_sand.rvmat),
+            QPATHTOF(data\jab_hull_sand.rvmat),
             QPATHTOF(data\jab_gear_sand.rvmat), QPATHTOF(data\jab_launcher_sand.rvmat),
             QPATHTOEF(bridge,data\jab_bridge_sand.rvmat)
         };

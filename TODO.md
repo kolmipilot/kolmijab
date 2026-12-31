@@ -40,6 +40,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [ ] Look at the turned out commander in the game: hands, height, lid.
 - [x] Remove the muzzle flash of the ABV's machine gun that hung over the cylinders.
 - [ ] Look at the model in the game: textures, distant detail levels, shadows, interior, and the blade and the bridge while they move (kolmipilot). Only renders and a server without a picture have been used so far.
+- [x] New UV layout and new textures: one 4096 px set for the hull, one for the superstructure with the launcher and the skirts, one for the bridge. Selections `camo_hull`, `camo_launcher`, `camo_bridge` and `camo_gear`. Beams of the launcher and plates of the bridge that were inside out, and showed as dark patches, are turned round (2026-12-31).
 
 ## 3. Vehicle
 
