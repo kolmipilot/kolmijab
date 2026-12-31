@@ -13,7 +13,7 @@
 #define MOTION_PICK_UP "pickUp"
 #define MOTION_STOW "stow"
 
-#define BRIDGE_LENGTH 19.2 // Metres, as modelled
+#define BRIDGE_LENGTH 20.7 // Metres, as modelled
 #define BRIDGE_WIDTH 4.2
 #define BRIDGE_SELECTION "camo_bridge" // Same name on the vehicle and on the laid bridge
 #define TREAD_OFFSET 1.24 // From the middle line to the middle of a treadway

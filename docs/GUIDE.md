@@ -4,14 +4,14 @@ Driver and commander can both work the bridge, from the **ACE self interaction m
 
 ## Laying the bridge
 
-1. Stop at the edge, facing the gap, as level as possible. Keep the engine running.
+1. Stop at the edge, facing the gap, as level as possible. The engine may be off, and the commander can do it without a driver.
 2. Choose **Lay bridge**. The launcher unfolds the bridge in 60 seconds (setting).
 3. The vehicle is held in place meanwhile. If it is moved by more than 1 m all the same, the launcher comes back.
 4. When the bridge is down, the empty launcher folds in 12 seconds. You can drive off right away. Go backwards first: the blade passes through the bridge if you drive forward in the first seconds.
 
 **Stop and stow launcher** stops the work and brings the bridge back.
 
-The bridge is 19.2 m long and 4.2 m wide, so leave some length on both banks.
+The bridge is 20.7 m long and 4.2 m wide, so leave some length on both banks.
 
 ## Picking it up
 
@@ -23,7 +23,6 @@ The bridge is 19.2 m long and 4.2 m wide, so leave some length on both banks.
 
 | Message | What to do |
 |---|---|
-| The launcher needs a running engine. | Start the engine |
 | Stop the vehicle first. | Stop |
 | The launcher is broken and needs repair. | Repair the vehicle |
 | Someone or something is in the way of the bridge. | Clear the area under and around the bridge |
@@ -80,5 +79,4 @@ To send AI over the bridge, give the driver a path with `setDriveOnPath`.
 
 - The bridge has been tested on dedicated servers with AI crews, but not yet with several players or with players who join a running mission.
 - AI drives around the bridge and not over it, unless a script gives it a path.
-- With ACE vehicle damage switched on, an AI crew may leave the vehicle after any real hit.
 - If the vehicle drives forward in the first seconds after laying, its blade passes through the bridge.

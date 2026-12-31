@@ -546,7 +546,7 @@ class CfgVehicles {
         EGVAR(bridge,pitch) = "bridge_pitch";
         EGVAR(bridge,hitPoint) = "HitLauncher";
         EGVAR(bridge,near) = "bridge_near"; // Memory point under the near end of the laid bridge
-        EGVAR(bridge,length) = 19.2; // From there to the far end
+        EGVAR(bridge,length) = 20.7; // From there to the far end
         EGVAR(bridge,maxPitch) = 12; // Degrees at 1 of the pitch source, see data\model.cfg
 
         class AnimationSources {

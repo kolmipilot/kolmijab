@@ -4,7 +4,7 @@ Adds the M1110 Joint Assault Bridge, an armoured bridge layer with a fully worki
 [h2]Features[/h2]
 [list]
 [*]M1110 JAB in woodland and sand, with modelled places for driver and commander
-[*]Working 19.2 m scissor bridge that carries tanks
+[*]Working 20.7 m scissor bridge that carries tanks
 [*]The bridge can be picked up from either end
 [*]Clear messages when the ground does not allow the bridge
 [*]Laying time from 10 to 300 seconds
@@ -13,7 +13,7 @@ Adds the M1110 Joint Assault Bridge, an armoured bridge layer with a fully worki
 [h2]How to use it[/h2]
 [list]
 [*]Find it in Eden or Zeus under BLUFOR, NATO, Tanks
-[*]Stop at the edge of the gap with the engine running
+[*]Stop at the edge of the gap, facing it
 [*]ACE self interaction: Lay bridge
 [*]To take it back, drive up to either end and choose Pick up bridge
 [/list]
@@ -28,7 +28,6 @@ Adds the M1110 Joint Assault Bridge, an armoured bridge layer with a fully worki
 [list]
 [*]The bridge has been tested on dedicated servers with AI crews, but not yet with several players or with players who join a running mission.
 [*]AI drives around the bridge and not over it, unless a script gives it a path.
-[*]With ACE vehicle damage switched on, an AI crew may leave the vehicle after any real hit.
 [*]If the vehicle drives forward in the first seconds after laying, its blade passes through the bridge.
 [/list]
 

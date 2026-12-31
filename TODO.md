@@ -21,7 +21,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 ## 2. Model
 
 - [x] Supply pictures of the JAB (kolmipilot, 2026-12-27). They are in `models/`, which Git ignores.
-- [x] Dimensions of the vehicle and the bridge. The laid bridge is 19.2 m long.
+- [x] Dimensions of the vehicle and the bridge. The laid bridge is 20.7 m long, 1.5 m more since 2026-12-31.
 - [x] Find out whether rran81's permission covers this mod. It does, confirmed by kolmipilot (2026-12-28).
 - [x] Take hull, running gear, tracks and driver's place from the ABV.
 - [x] Model the scissor bridge and the launcher from scratch, with woodland and sand paint.
@@ -44,9 +44,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 
 - [x] Config with a driver and a commander. An AI drives it on a road and over the bridge on a local server (2026-12-27).
 - [x] Eden and Zeus entry with a preview picture.
-- [x] Damage by place, checked with real rockets on local servers: one hit at the rear stops the engine, two in the hull destroy the vehicle. Rifles and .50 cal do nothing.
-- [x] ACE vehicle damage: the engine stops the same way. Two hits in the hull nearly always knock the vehicle out, but ACE leaves a wreck that can be repaired.
-- [ ] With ACE vehicle damage, an AI crew may leave after any real hit, because ACE takes a vehicle without a gunner for one that cannot shoot.
+- [x] Damage by place and by the penetration of the weapon, the same with and without ACE. `hemtt launch damage_test` and `damage_test_no_ace` before every release, all 24 cases have to pass (2026-12-31).
 - [ ] The paint does not change when the vehicle is damaged or destroyed.
 - [ ] Drive it as a player: both seats, commander's place, camera and screens, driver's screen, getting in and out, sounds.
 
@@ -55,7 +53,8 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 Checked on local dedicated servers without players (2026-12-27).
 
 - [x] Lay the bridge on flat ground and on slopes up to 12 degrees. The default pace takes 60 seconds.
-- [x] Refuse with the engine off, with people in the way, on ground that is too uneven, and over deep water.
+- [x] The engine may be off, and the commander can lay the bridge without a driver (2026-12-31).
+- [x] Refuse with people in the way, on ground that is too uneven, and over deep water.
 - [x] Drive over the laid bridge with a tank, an MRAP, a truck and the JAB, driven by AI on a scripted path. A soldier and a tank stand on it, the tank also with nothing underneath.
 - [x] Pick the bridge up from the other end. Paint and damage are kept.
 - [x] Fold the empty launcher in 12 seconds and let the vehicle drive off meanwhile, backwards or forwards over the bridge.
@@ -65,10 +64,9 @@ Checked on local dedicated servers without players (2026-12-27).
 - [ ] AI drives around the bridge instead of over it unless a script gives it a path.
 - [x] A broken launcher does not start until it is repaired. One that breaks while it moves still finishes.
 - [x] ACE3 is no longer required. Without it the bridge is worked from the action menu, with it from the ACE self interaction as before (2026-12-30).
-- [x] Menu test for every release: `hemtt launch menu_test` and `hemtt launch menu_test_no_ace`. A player uses the entries and the key from both seats. All 18 cases have to pass (2026-12-30).
+- [x] Menu test for every release: `hemtt launch menu_test` and `hemtt launch menu_test_no_ace`. A player uses the entries and the key from both seats. All 16 cases have to pass (2026-12-31).
 - [x] Late joiner on a local server: laid bridge, menu and key, with and without ACE (2026-12-30).
 - [ ] Test with several players and a change of driver.
-- [ ] On a server the commander can start the launcher with the engine off if nobody sits in the driver's seat: the server still takes the engine for running. The driver is refused as intended (2026-12-30).
 
 ## 5. Release
 

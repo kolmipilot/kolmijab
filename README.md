@@ -33,7 +33,7 @@ The vehicle is also part of [kolmipilot's Combat Engineering Vehicles](https://s
 
 ## Features
 
-* **Scissor bridge:** 19.2 m long. It unfolds from the vehicle, adapts to slopes of up to 12 degrees and carries tanks.
+* **Scissor bridge:** 20.7 m long. It unfolds from the vehicle, adapts to slopes of up to 12 degrees and carries tanks.
 * **Picked up from both ends:** Drive across and take the bridge along. Paint and damage are kept.
 * **Checks the ground:** The launcher refuses with a clear message if the ground, deep water or people are in the way.
 * **Two crew members:** Driver and commander, both with modelled places and live screens. Either of them can work the bridge.
@@ -45,7 +45,7 @@ The vehicle has no weapons, like the real one.
 ## Quick start
 
 1. Place **M1110 JAB** in Eden or Zeus under BLUFOR, NATO, Tanks.
-2. Stop at the edge of the gap, facing it, with the engine running.
+2. Stop at the edge of the gap, facing it. The engine may be off.
 3. Open the ACE self interaction and choose **Lay bridge**. It takes 60 seconds by default. Do not move the vehicle.
 4. Back off once the bridge is down, then drive across.
 
@@ -55,7 +55,6 @@ The [guide](./docs/GUIDE.md) explains picking the bridge up and every message.
 
 * The bridge has been tested on dedicated servers with AI crews, but not yet with several players or with players who join a running mission.
 * AI drives around the bridge and not over it, unless a script gives it a path.
-* With ACE vehicle damage switched on, an AI crew may leave the vehicle after any real hit.
 * If the vehicle drives forward in the first seconds after laying, its blade passes through the bridge.
 
 ## Building

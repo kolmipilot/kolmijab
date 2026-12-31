@@ -17,10 +17,6 @@
             <English>Bridge</English>
             <Polish>Most</Polish>
         </Key>
-        <Key ID="STR_KOLMIJAB_Bridge_EngineOff">
-            <English>The launcher needs a running engine.</English>
-            <Polish>Wyrzutnia wymaga włączonego silnika.</Polish>
-        </Key>
         <Key ID="STR_KOLMIJAB_Bridge_Forward">
             <English>forward</English>
             <Polish>do przodu</Polish>

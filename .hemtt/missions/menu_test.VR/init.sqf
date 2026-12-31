@@ -105,14 +105,9 @@ T_finish = {
 
         [T_vehicle, false] remoteExecCall ["engineOn", T_vehicle];
         sleep 1;
-        [T_vehicle, "lay"] call T_run;
-        sleep 1;
-        [_seat + ": does not start with the engine off", call T_motion isEqualTo ""] call T_check;
-        [T_vehicle, true] remoteExecCall ["engineOn", T_vehicle];
-        [{isEngineOn T_vehicle}, 3] call T_wait;
 
         [T_vehicle, "lay"] call T_run;
-        [_seat + ": starts laying", [{call T_motion isEqualTo "lay"}, 3] call T_wait] call T_check;
+        [_seat + ": starts laying, alone and with the engine off", !isEngineOn T_vehicle && [{call T_motion isEqualTo "lay"}, 3] call T_wait] call T_check;
         sleep 1;
         [_seat + ": can only stop now", [T_vehicle, "stow"] call T_can && !([T_vehicle, "lay"] call T_can)] call T_check;
         [T_vehicle, "stow"] call T_run;
