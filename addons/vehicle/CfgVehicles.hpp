@@ -550,6 +550,14 @@ class CfgVehicles {
         EGVAR(bridge,maxPitch) = 12; // Degrees at 1 of the pitch source, see data\model.cfg
 
         class AnimationSources {
+            class HitLTrack_src { // Takes a destroyed track off its wheels in data\model.cfg
+                source = "Hit";
+                hitpoint = "HitLTrack";
+                raw = 1;
+            };
+            class HitRTrack_src: HitLTrack_src {
+                hitpoint = "HitRTrack";
+            };
             class bridge_launch {
                 source = "user";
                 animPeriod = 60; // The bridge addon sets the pace, see ANIMATION_PERIOD there

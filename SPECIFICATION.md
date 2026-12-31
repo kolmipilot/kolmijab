@@ -61,6 +61,8 @@ Prefix `z\kolmijab`, HEMTT and CBA, laid out like the ABV mod.
 
 Rules taken over from the ABV mod [Proposed]: the server decides and checks requests, players who join late see the right state, no loops while nothing happens, tunable values are CBA settings, and all player-facing text is in `stringtable.xml` in English and Polish.
 
+**Tracks.** (Asked for by kolmipilot, 2026-12-31.) The track is made of links, as on the ABV. A destroyed track comes off the wheels, left and right separately, and is back after any repair.
+
 **Protection.** (Decided by kolmipilot, 2026-12-30.) The mod works out the hits of its own vehicle, the same with ACE vehicle damage, without it and without ACE. The depth that a round goes through, taken from its config, is compared with the thickness of the plate that was hit. What is left over is the damage, so weapons of other mods work too. A hit in front takes the hull. A hit in the side takes the hull and the track there, in the rear third also the engine. The rear plate takes the engine first. The launcher and the folded bridge take hits of their own. Besides the parts, every hit adds to one sum for the whole vehicle, which is destroyed when it is full. Repairing the parts takes the sum down. The first anti-tank mine breaks the track on its side and costs the hull 20 to 30 %; crew and engine are unhurt, and the fourth destroys the vehicle. .50 cal fire and 30 mm high explosive do nothing. Bombs, artillery, satchels, fire and falls stay with the game. Each hit is counted once, where the vehicle is local.
 
 Measured by `damage_test`, after that many hits in one place:

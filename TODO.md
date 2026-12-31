@@ -24,6 +24,7 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 - [x] Dimensions of the vehicle and the bridge. The laid bridge is 20.7 m long, 1.5 m more since 2026-12-31.
 - [x] Find out whether rran81's permission covers this mod. It does, confirmed by kolmipilot (2026-12-28).
 - [x] Take hull, running gear, tracks and driver's place from the ABV.
+- [x] Track made of links, a destroyed track comes off, left and right separately (2026-12-31).
 - [x] Model the scissor bridge and the launcher from scratch, with woodland and sand paint.
 - [x] Detail levels, collision, driving and hit geometry, named points and animations.
 - [x] Commander's place in the hull under the cupola, with windows, consoles, camera picture and a live bridge screen. Seen in the game by kolmipilot.
