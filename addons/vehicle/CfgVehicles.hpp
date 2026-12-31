@@ -106,6 +106,10 @@ class CfgVehicles {
             {{0}, "_target selectionPosition ['hatch_commander', 'Memory']"}
         }};
 
+        // Lights. The lenses glow through these selections of the model
+        selectionBackLights = "zadni svetlo";
+        selectionBrakeLights = "brzdove svetlo";
+
         // Protection
         armor = 600;
         armorStructural = 4;
